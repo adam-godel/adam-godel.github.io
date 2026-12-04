@@ -301,7 +301,9 @@ p a:hover {
 @media (max-width: 767px) {
   .profile-header {
     flex-direction: column;
-    gap: 1.25rem;
+    /* Small gap: the top of the signature image is mostly empty (only the
+       tall strokes reach it), so this still reads as normal spacing. */
+    gap: 0.5rem;
     padding: 2rem 0 2.5rem;
     text-align: center;
   }
