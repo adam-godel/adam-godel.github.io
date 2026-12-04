@@ -153,3 +153,184 @@ p a:hover {
 .box-bibtex-src {
   display: none;
 }
+
+
+/* Site header (layouts/_partials/header/profile.html): photo beside the
+   signature, with the icons and the nav sharing one row underneath it. */
+/* Sizes are balanced so the photo is about as tall as the signature plus the
+   icon/nav row beside it. */
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  padding: 2.5rem 0 3rem;
+}
+
+.profile-photo {
+  flex-shrink: 0;
+}
+
+.profile-photo picture {
+  display: block;
+}
+
+.profile-avatar {
+  display: block;
+  width: 9rem;
+  height: 9rem;
+  object-fit: cover;
+  border-radius: 999px;
+}
+
+.profile-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.profile-text h1 {
+  margin: 0;
+}
+
+.profile-signature {
+  display: inline-block;
+}
+
+.profile-signature img {
+  display: block;
+  width: 13rem;
+  height: auto;
+}
+
+/* Icons on the left, nav on the right edge, on one line */
+.profile-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
+  margin-top: 0;
+}
+
+/* Icons are 24px in 36px boxes (6px each side) with a 4px gap, so they sit
+   16px apart visually. */
+.profile-links {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  margin-left: -0.375rem;
+}
+
+.profile-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  font-size: 1.5rem;
+  color: rgba(var(--color-neutral-500), 1);
+  transition: color 0.15s ease, transform 0.15s ease;
+  /* Keep the icon on its own layer at all times so scaling on hover doesn't
+     re-snap it to a different pixel and nudge it sideways. */
+  will-change: transform;
+  backface-visibility: hidden;
+}
+
+.profile-icon:hover {
+  color: var(--body-color);
+  transform: scale(1.15);
+}
+
+/* Undo Congo's inline icon offsets so the icons center on one line */
+.profile-icon .icon {
+  display: block;
+  padding: 0;
+}
+
+.profile-icon .icon svg {
+  display: block;
+}
+
+.profile-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.profile-nav a {
+  font-weight: 600;
+  color: var(--body-color);
+  text-decoration: none;
+  text-underline-offset: 0.3em;
+  text-decoration-thickness: 2px;
+}
+
+.profile-nav a:hover,
+.profile-nav a[aria-current="page"] {
+  text-decoration-line: underline;
+}
+
+.home-bio {
+  max-width: 65ch;
+}
+
+.home-bio > :first-child {
+  margin-top: 0;
+}
+
+/* Tablet: shrink the photo and signature slightly; the nav wraps under the
+   icons when the row runs out of room. */
+@media (max-width: 1023px) {
+  .profile-header {
+    gap: 1.75rem;
+  }
+
+  .profile-avatar {
+    width: 8rem;
+    height: 8rem;
+  }
+
+  .profile-signature img {
+    width: 12rem;
+  }
+}
+
+/* Phone: stack everything and center it */
+@media (max-width: 767px) {
+  .profile-header {
+    flex-direction: column;
+    gap: 1.25rem;
+    padding: 2rem 0 2.5rem;
+    text-align: center;
+  }
+
+  .profile-avatar {
+    width: 9rem;
+    height: 9rem;
+  }
+
+  .profile-text {
+    width: 100%;
+  }
+
+  .profile-signature img {
+    width: 13rem;
+    margin: 0 auto;
+  }
+
+  .profile-row {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .profile-links {
+    margin-left: 0;
+  }
+
+  .profile-nav ul {
+    justify-content: center;
+    column-gap: 1.5rem;
+  }
+}

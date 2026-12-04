@@ -1,0 +1,73 @@
+{{- /*
+  Site header shown on every page (selected with [header] layout = "profile"
+  in config/_default/params.toml): photo beside the signature (links home),
+  with a row underneath holding the contact/CV icons on the left and the main
+  menu on the right. Name, image, links and cv come from [params.author] in
+  config/_default/languages.en.toml; the signature is [header] logo.
+*/ -}}
+{{- $author := site.Language.Params.Author }}
+{{- $name := $author.name | default site.Title }}
+{{- $home := "" | relLangURL }}
+<header class="profile-header print:hidden">
+  {{- with $author.image }}
+    {{- with resources.Get . }}
+      {{- $webp := site.Params.enableImageWebp | default true }}
+      <a href="{{ $home }}" class="profile-photo" tabindex="-1" aria-hidden="true">
+        {{- partial "picture.html" (dict "img" . "alt" "" "class" "profile-avatar" "lazy" false "webp" $webp) -}}
+      </a>
+    {{- end }}
+  {{- end }}
+  <div class="profile-text">
+    {{- with site.Params.header.logo }}
+      {{- with resources.Get . }}
+        {{- $signature := printf `<a href="%s" class="profile-signature" rel="me"><img src="%s" width="%d" height="%d" alt="%s" /></a>` $home .RelPermalink .Width .Height $name }}
+        {{- if $.IsHome }}
+          <h1>{{ $signature | safeHTML }}</h1>
+        {{- else }}
+          {{ $signature | safeHTML }}
+        {{- end }}
+      {{- end }}
+    {{- end }}
+    <div class="profile-row">
+      <div class="profile-links">
+        {{- range $links := $author.links }}
+          {{- range $label, $url := $links }}
+            <a
+              class="profile-icon"
+              href="{{ $url | safeURL }}"
+              target="_blank"
+              rel="me noopener noreferrer"
+              aria-label="{{ $label | title }}"
+              title="{{ $label | title }}"
+              >{{ partial "icon.html" $label }}</a
+            >
+          {{- end }}
+        {{- end }}
+        {{- with $author.cv }}
+          <a
+            class="profile-icon"
+            href="{{ . }}"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="CV"
+            title="CV"
+            >{{ partial "icon.html" "graduation-cap" }}</a
+          >
+        {{- end }}
+      </div>
+      {{- with site.Menus.main }}
+        <nav class="profile-nav" aria-label="Main">
+          <ul>
+            {{- range . }}
+              {{- if .Params.action }}{{ continue }}{{ end }}
+              {{- $current := or ($.IsMenuCurrent "main" .) (eq $.RelPermalink .URL) }}
+              <li>
+                <a href="{{ .URL }}"{{ if $current }} aria-current="page"{{ end }}>{{ .Name }}</a>
+              </li>
+            {{- end }}
+          </ul>
+        </nav>
+      {{- end }}
+    </div>
+  </div>
+</header>

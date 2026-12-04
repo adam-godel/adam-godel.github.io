@@ -12,7 +12,7 @@ enableImageWebp = true
 fingerprintAlgorithm = "sha256"
 
 [header]
-  layout = "basic"
+  layout = "profile"
   showTitle = false
   logo = "img/logo.png"
 
@@ -23,7 +23,7 @@ fingerprintAlgorithm = "sha256"
   showScrollToTop = true
 
 [homepage]
-  layout = "profile"
+  layout = "about"
   showRecent = false
   recentLimit = 5
 

@@ -12,6 +12,7 @@ title = "Adam Godel"
   name = "Adam Godel"
   image = "img/headshot.jpg"
   headline = "Math & CS at BU '27"
+  cv = "/files/CV.pdf"
   links = [
     { email = "mailto:agodel@bu.edu" },
     { linkedin = "https://www.linkedin.com/in/adam-godel/" },

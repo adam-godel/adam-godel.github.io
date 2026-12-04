@@ -1,0 +1,8 @@
+{{- /*
+  Homepage body: the bio from content/_index.md. The photo, signature, links
+  and nav come from the site header (layouts/_partials/header/profile.html).
+  Selected with [homepage] layout = "about" in config/_default/params.toml.
+*/ -}}
+<article class="home-bio prose dark:prose-invert">
+  {{ .Content | emojify }}
+</article>
