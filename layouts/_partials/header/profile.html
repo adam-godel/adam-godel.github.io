@@ -20,7 +20,19 @@
   <div class="profile-text">
     {{- with site.Params.header.logo }}
       {{- with resources.Get . }}
-        {{- $signature := printf `<a href="%s" class="profile-signature" rel="me"><img src="%s" width="%d" height="%d" alt="%s" /></a>` $home .RelPermalink .Width .Height $name }}
+        {{- /* An SVG has no pixel size: take its aspect ratio from the viewBox */}}
+        {{- $w := 0 }}
+        {{- $h := 0 }}
+        {{- if eq .MediaType.SubType "svg" }}
+          {{- with findRESubmatch `viewBox="\s*[-\d.]+[\s,]+[-\d.]+[\s,]+([\d.]+)[\s,]+([\d.]+)` .Content 1 }}
+            {{- $w = mul (float (index . 0 1)) 10 | math.Round | int }}
+            {{- $h = mul (float (index . 0 2)) 10 | math.Round | int }}
+          {{- end }}
+        {{- else }}
+          {{- $w = .Width }}
+          {{- $h = .Height }}
+        {{- end }}
+        {{- $signature := printf `<a href="%s" class="profile-signature" rel="me"><img src="%s" width="%d" height="%d" alt="%s" /></a>` $home .RelPermalink $w $h $name }}
         {{- if $.IsHome }}
           <h1>{{ $signature | safeHTML }}</h1>
         {{- else }}

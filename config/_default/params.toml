@@ -14,7 +14,7 @@ fingerprintAlgorithm = "sha256"
 [header]
   layout = "profile"
   showTitle = false
-  logo = "img/logo.png"
+  logo = "img/logo.svg"
 
 [footer]
   showCopyright = false
