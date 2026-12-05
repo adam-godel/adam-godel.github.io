@@ -19,7 +19,7 @@ As you might imagine, the better sharing choice depends on the input size and ne
 
 We realized that due to these differences, a *mixed-mode* framework would be the best way to go for solving this task. You can imagine that for something like data imputation, where you need to transmit the whole database, Boolean sharing might work better, while for schema matching, which operates on a far smaller amount of data, Yao sharing might work better.
 
-We introduce two protocols for computing the edit distance: **Medusa-Viper** uses Yao sharing and is optimized for computation between pairwise vectors, while **Medusa-Hydra** uses Boolean sharing and is optimized for computation between a query and a large database.
+We introduce two protocols for computing the edit distance: **Medusa-Viper** uses Yao sharing and is optimized for computation between pairwise vectors, while **Medusa-Hydra** uses Boolean sharing and is optimized for computation between a query and a large database. We built a cost model that predicts which of the two will be faster for a given workload and network, so Medusa can pick the right one automatically.
 
 {{< svg src="sharing-modes.svg" caption="Medusa's two protocols: Medusa-Hydra uses Boolean sharing, and Medusa-Viper uses Yao sharing." >}}
 
