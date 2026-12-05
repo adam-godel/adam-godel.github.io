@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 396 218" role="img" aria-label="Boolean sharing, used by Medusa-Hydra: parties P0 and P1 exchange many rounds of messages with less data each. Yao sharing, used by Medusa-Viper: P0 sends P1 one round with more data.">
+  <style>
+    .sm-heading { font-size: 16px; font-weight: 700; fill: var(--body-color, #000); }
+    .sm-note { font-size: 14px; font-style: italic; fill: var(--text-muted, #777); }
+    .sm-party { fill: var(--surface-1, #fff); stroke: rgb(var(--color-neutral-800, 51, 51, 51)); stroke-width: 1.5; }
+    .sm-label { font-size: 22px; font-style: italic; fill: var(--body-color, #000); }
+    .sm-sub { font-size: 14px; font-style: normal; }
+    .sm-thin { fill: none; stroke: rgb(var(--color-neutral-600, 119, 119, 119)); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+    .sm-thick { fill: rgb(var(--color-neutral-600, 119, 119, 119)); }
+  </style>
+  <g font-family="inherit">
+    <!-- Boolean sharing: many rounds, back and forth -->
+    <text class="sm-heading" x="0" y="20">Boolean Sharing → Medusa-Hydra</text>
+    <rect class="sm-party" x="1" y="34" width="76" height="64" rx="10" />
+    <rect class="sm-party" x="191" y="34" width="76" height="64" rx="10" />
+    <text class="sm-label" x="39" y="73" text-anchor="middle">P<tspan class="sm-sub" dy="5">0</tspan></text>
+    <text class="sm-label" x="229" y="73" text-anchor="middle">P<tspan class="sm-sub" dy="5">1</tspan></text>
+    <path class="sm-thin" d="M88 51H180M174 46.5L180 51L174 55.5" />
+    <path class="sm-thin" d="M180 61H88M94 56.5L88 61L94 65.5" />
+    <path class="sm-thin" d="M88 71H180M174 66.5L180 71L174 75.5" />
+    <path class="sm-thin" d="M180 81H88M94 76.5L88 81L94 85.5" />
+    <text class="sm-note" x="283" y="62">Many rounds,</text>
+    <text class="sm-note" x="283" y="80">less data each</text>
+
+    <!-- Yao sharing: one round, one big message -->
+    <text class="sm-heading" x="0" y="136">Yao Sharing → Medusa-Viper</text>
+    <rect class="sm-party" x="1" y="150" width="76" height="64" rx="10" />
+    <rect class="sm-party" x="191" y="150" width="76" height="64" rx="10" />
+    <text class="sm-label" x="39" y="189" text-anchor="middle">P<tspan class="sm-sub" dy="5">0</tspan></text>
+    <text class="sm-label" x="229" y="189" text-anchor="middle">P<tspan class="sm-sub" dy="5">1</tspan></text>
+    <path class="sm-thick" d="M88 175H156V165L180 182L156 199V189H88Z" />
+    <text class="sm-note" x="283" y="178">One round,</text>
+    <text class="sm-note" x="283" y="196">more data each</text>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+{{- /*
+  Included at the end of <head> by layouts/_partials/head.html.
+  Loads the KaTeX stylesheet (vendored by Congo in assets/lib/katex) only on
+  pages whose math was rendered by layouts/_markup/render-passthrough.html.
+  The stylesheet stays out of the main CSS bundle because it loads its fonts
+  from a relative fonts/ folder, which is published next to it here.
+*/ -}}
+{{- $noop := .WordCount }}{{/* renders the content first, so hasMath is set */}}
+{{- if .Store.Get "hasMath" }}
+  {{- $algorithm := site.Params.fingerprintAlgorithm | default "sha256" }}
+  {{- with resources.Get "lib/katex/katex.min.css" | resources.Fingerprint $algorithm }}
+    <link rel="stylesheet" type="text/css" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" />
+  {{- end }}
+  {{- range resources.Match "lib/katex/fonts/*" }}
+    {{- $noop := .Publish }}
+  {{- end }}
+{{- end }}

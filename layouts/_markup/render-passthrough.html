@@ -1,0 +1,29 @@
+{{- /*
+  Renders LaTeX captured by the Goldmark passthrough extension (delimiters in
+  config/_default/markup.toml) to KaTeX HTML at build time, so pages need no
+  math JavaScript. Site-wide macros are defined in $macros below (not in
+  params.toml, because Hugo lowercases config keys: \C would become \c).
+  Marks the page with "hasMath" so layouts/_partials/extend-head.html loads
+  the KaTeX stylesheet. Invalid TeX fails the build with the file name.
+*/ -}}
+{{- $macros := dict
+  "\\R" "\\mathbb{R}"
+  "\\C" "\\mathbb{C}"
+  "\\N" "\\mathbb{N}"
+  "\\Z" "\\mathbb{Z}"
+}}
+{{- $opts := dict
+  "output" "htmlAndMathml"
+  "displayMode" (eq .Type "block")
+  "macros" $macros
+}}
+{{- with try (transform.ToMath .Inner $opts) }}
+  {{- with .Err }}
+    {{- errorf "Unable to render math %q in %s: %s" $.Inner $.Page.File.Path . }}
+  {{- else }}
+    {{- .Value }}
+    {{- /* End-of-formula marker for layouts/_partials/functions/description.html; minify strips it from the published HTML */}}
+    {{- "<!--/math-->" | safeHTML }}
+    {{- $.Page.Store.Set "hasMath" true }}
+  {{- end }}
+{{- end -}}

@@ -1,0 +1,22 @@
+{{- /*
+  A post: title, date and content. Content is not passed through
+  emojify, which would rewrite things like ":x:" inside code. Math, code,
+  images and tables are rendered by the hooks in layouts/_markup and Congo's
+  render-image hook. Styles are the .blog-post-* rules in custom.css.
+*/ -}}
+{{ define "main" }}
+  <article class="blog-post">
+    <header class="blog-post-header">
+      <h2 class="blog-post-title">{{ .Title }}</h2>
+      <time class="blog-post-date" datetime="{{ .Date.Format "2006-01-02" }}">
+        {{- partial "functions/date.html" .Date -}}
+      </time>
+    </header>
+    <div class="blog-post-body prose dark:prose-invert">
+      {{ .Content }}
+    </div>
+    <footer class="blog-post-footer print:hidden">
+      <a class="blog-back" href="{{ .Parent.RelPermalink }}">&larr; All posts</a>
+    </footer>
+  </article>
+{{ end }}

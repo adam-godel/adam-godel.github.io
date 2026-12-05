@@ -60,7 +60,8 @@
           <ul>
             {{- range . }}
               {{- if .Params.action }}{{ continue }}{{ end }}
-              {{- $current := or ($.IsMenuCurrent "main" .) (eq $.RelPermalink .URL) }}
+              {{- /* A section's item stays current on its child pages too (e.g. Posts on /posts/<post>/) */}}
+              {{- $current := or ($.IsMenuCurrent "main" .) (eq $.RelPermalink .URL) (and (ne .URL "/") (hasPrefix $.RelPermalink .URL)) }}
               <li>
                 <a href="{{ .URL }}"{{ if $current }} aria-current="page"{{ end }}>{{ .Name }}</a>
               </li>

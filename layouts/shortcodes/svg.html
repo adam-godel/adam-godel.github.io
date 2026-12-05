@@ -1,0 +1,21 @@
+{{- /*
+  Inline an SVG from the page bundle, so it uses the site's font and colors
+  (an SVG in an <img> can't see either). Give the SVG font-family="inherit"
+  and colors like var(--body-color) to match the page.
+
+    {{< svg src="diagram.svg" caption="Optional caption, *markdown* ok" >}}
+
+  maxWidth caps the drawn width (any CSS length; default 26rem, see
+  .svg-figure in assets/css/custom.css): maxWidth="100%" fills the column.
+*/ -}}
+{{- $src := .Get "src" }}
+{{- with .Page.Resources.Get $src }}
+<figure class="svg-figure"{{ with $.Get "maxWidth" }} style="--svg-max-width: {{ . | safeCSS }}"{{ end }}>
+  {{ .Content | safeHTML }}
+  {{- with $.Get "caption" }}
+  <figcaption>{{ . | markdownify }}</figcaption>
+  {{- end }}
+</figure>
+{{- else }}
+  {{- errorf "svg shortcode: %q not found in %s" $src .Page.File.Path }}
+{{- end }}

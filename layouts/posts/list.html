@@ -1,0 +1,29 @@
+{{- /*
+  /posts/: the section intro (body of content/posts/_index.md, optional) and
+  every post, newest first, with its date. No pagination. Styles are the
+  .blog-* rules in assets/css/custom.css.
+*/ -}}
+{{ define "main" }}
+  <div class="blog">
+    <header class="blog-header">
+      <h2 class="blog-title">{{ .Title }}</h2>
+      {{- with .Content }}
+        <div class="blog-intro prose dark:prose-invert">{{ . }}</div>
+      {{- end }}
+    </header>
+    {{- with .RegularPages.ByDate.Reverse }}
+      <ul class="blog-list">
+        {{- range . }}
+          <li class="blog-item">
+            <a class="blog-item-title" href="{{ .RelPermalink }}">{{ .Title }}</a>
+            <time class="blog-item-date" datetime="{{ .Date.Format "2006-01-02" }}">
+              {{- partial "functions/date.html" .Date -}}
+            </time>
+          </li>
+        {{- end }}
+      </ul>
+    {{- else }}
+      <p class="blog-empty">No posts yet.</p>
+    {{- end }}
+  </div>
+{{ end }}

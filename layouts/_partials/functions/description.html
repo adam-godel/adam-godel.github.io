@@ -1,0 +1,20 @@
+{{- /*
+  The page's description as plain text, for the search-result snippet and
+  link previews (layouts/_partials/head.html, opengraph.html and
+  twitter_cards.html): its `description` front matter if set, otherwise the
+  text of its first paragraph, so posts don't need one written by hand.
+
+  KaTeX writes each formula three times (MathML, its TeX source and the
+  visible HTML), so plain text would read "O(n)O(n)O(n)". Everything after
+  the MathML is cut, up to the <!--/math--> marker that
+  layouts/_markup/render-passthrough.html puts after each formula, leaving
+  "O(n)" once.
+*/ -}}
+{{- $d := .Description }}
+{{- if not $d }}
+  {{- with findRE `(?s)<p>.*?</p>` (string .Content) 1 }}
+    {{- $p := replaceRE `(?s)<annotation.*?<!--/math-->` "" (index . 0) }}
+    {{- $d = $p | plainify | htmlUnescape }}
+  {{- end }}
+{{- end }}
+{{- return strings.TrimSpace (replaceRE `\s+` " " $d) }}

@@ -2,8 +2,20 @@
 [goldmark.renderer]
   unsafe = true
 
+# Math in posts: $...$ or \(...\) inline, $$...$$ or \[...\] display.
+# Passthrough keeps Markdown from touching the TeX; it is rendered at build
+# time by layouts/_markup/render-passthrough.html. Write a literal dollar
+# sign as \$.
+[goldmark.extensions.passthrough]
+  enable = true
+  [goldmark.extensions.passthrough.delimiters]
+    block = [['\[', '\]'], ['$$', '$$']]
+    inline = [['\(', '\)'], ['$', '$']]
+
 [highlight]
   noClasses = false
+  guessSyntax = false
+  tabWidth = 2
 
 [tableOfContents]
   startLevel = 2
