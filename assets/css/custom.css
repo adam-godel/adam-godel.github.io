@@ -547,6 +547,12 @@ p a:hover {
   white-space: nowrap;
 }
 
+/* Footnotes: the rule above them gets the same 1.25em as the paragraphs
+   around it and between footnotes, not prose's 3em */
+.blog-post-body .footnotes hr {
+  margin: 1.25em 0;
+}
+
 /* Images and captions (Congo's render-image hook emits <figure>) */
 .blog-post-body figure {
   margin: 2rem 0;
@@ -592,8 +598,9 @@ p a:hover {
   margin: 0;
 }
 
+/* Same space above the bottom line as below the top one (.blog-post-header) */
 .blog-post-footer {
-  margin-top: 3rem;
+  margin-top: 2rem;
   padding-top: 1.25rem;
   border-top: 1px solid var(--border-muted);
 }
@@ -631,6 +638,10 @@ p a:hover {
 
   .blog-post-header {
     margin-bottom: 1.5rem;
+  }
+
+  .blog-post-footer {
+    margin-top: 1.5rem;
   }
 
   .blog-post-body pre,
