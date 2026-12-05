@@ -10,7 +10,7 @@
   </style>
   <g font-family="inherit">
     <!-- Boolean sharing: many rounds, back and forth -->
-    <text class="sm-heading" x="0" y="20">Boolean Sharing → Medusa-Hydra</text>
+    <text class="sm-heading" x="0" y="20">Boolean sharing → Medusa-Hydra</text>
     <rect class="sm-party" x="1" y="34" width="76" height="64" rx="10" />
     <rect class="sm-party" x="191" y="34" width="76" height="64" rx="10" />
     <text class="sm-label" x="39" y="73" text-anchor="middle">P<tspan class="sm-sub" dy="5">0</tspan></text>
@@ -23,7 +23,7 @@
     <text class="sm-note" x="283" y="80">less data each</text>
 
     <!-- Yao sharing: one round, one big message -->
-    <text class="sm-heading" x="0" y="136">Yao Sharing → Medusa-Viper</text>
+    <text class="sm-heading" x="0" y="136">Yao sharing → Medusa-Viper</text>
     <rect class="sm-party" x="1" y="150" width="76" height="64" rx="10" />
     <rect class="sm-party" x="191" y="150" width="76" height="64" rx="10" />
     <text class="sm-label" x="39" y="189" text-anchor="middle">P<tspan class="sm-sub" dy="5">0</tspan></text>
