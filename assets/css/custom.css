@@ -4,6 +4,20 @@ html {
   scrollbar-gutter: stable;
 }
 
+/* Every page's content column (home bio, Publications-style pages, posts),
+   and with it every box, figure and code block in it. 65ch measured at the
+   page's text size: set it only on elements that inherit that size, not on
+   .prose ones (smaller text, so a narrower 65ch). */
+.page-column {
+  max-width: 65ch;
+}
+
+/* The 0.75rem Congo gives a page's first heading, which it keys to the
+   max-w-prose class this column replaces (layouts/single.html) */
+.prose .page-body > :first-child {
+  margin-top: 0.75rem;
+}
+
 p a:hover {
   background-color: #dedede !important;
   text-decoration-color: #dedede !important;
@@ -279,7 +293,7 @@ p a:hover {
 }
 
 .home-bio {
-  max-width: 65ch;
+  max-width: none;
 }
 
 /* Same 0.75rem Congo gives the first heading on other pages
@@ -353,21 +367,21 @@ p a:hover {
 /* ------------------------------------------------------------------------
    Posts (layouts/posts/list.html and layouts/posts/single.html).
    Classes keep the .blog-* prefix.
-   Width matches the other pages' text column (65ch). Breakpoints match the
+   Width is .page-column, like every other page. Breakpoints match the
    header's: 1023px (tablet) and 767px (phone).
    ------------------------------------------------------------------------ */
 
 .blog,
 .blog-post {
-  max-width: 65ch;
   /* Lines the first heading up with the other pages' (see .home-bio) */
   margin-top: 0.75rem;
 }
 
-/* Prose text is 1rem, so measuring the post at 1rem makes its 65ch header
-   and footer line up with the 65ch body column. */
-.blog-post {
-  font-size: 1rem;
+/* The post column is 65ch of the page's text size, the same width as the
+   Posts list. The body fills it, rather than taking Tailwind Typography's
+   own narrower 65ch cap (measured at prose's smaller 1rem text). */
+.blog-post-body {
+  max-width: none;
 }
 
 /* Page titles (the Posts list and each post) are h2s styled like the

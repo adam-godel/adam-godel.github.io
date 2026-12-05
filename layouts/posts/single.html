@@ -5,7 +5,7 @@
   render-image hook. Styles are the .blog-post-* rules in custom.css.
 */ -}}
 {{ define "main" }}
-  <article class="blog-post">
+  <article class="blog-post page-column">
     <header class="blog-post-header">
       <h2 class="blog-post-title">{{ .Title }}</h2>
       <time class="blog-post-date" datetime="{{ .Date.Format "2006-01-02" }}">

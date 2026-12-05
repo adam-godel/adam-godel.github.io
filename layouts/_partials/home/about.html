@@ -3,6 +3,8 @@
   and nav come from the site header (layouts/_partials/header/profile.html).
   Selected with [homepage] layout = "about" in config/_default/params.toml.
 */ -}}
-<article class="home-bio prose dark:prose-invert">
-  {{ .Content | emojify }}
-</article>
+<div class="page-column">
+  <article class="home-bio prose dark:prose-invert">
+    {{ .Content | emojify }}
+  </article>
+</div>

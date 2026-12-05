@@ -2,8 +2,8 @@
   {{- $images := .Resources.ByType "image" }}
   {{- $cover := $images.GetMatch (.Params.cover | default "*cover*") }}
   {{- $feature := $images.GetMatch (.Params.feature | default "*feature*") | default $cover }}
-  <article>
-    <header class="max-w-prose">
+  <article class="page-column">
+    <header>
       {{ if .Params.showBreadcrumbs | default (.Site.Params.article.showBreadcrumbs | default false) }}
         {{ partial "breadcrumbs.html" . }}
       {{ end }}
@@ -43,11 +43,11 @@
           </div>
         </div>
       {{ end }}
-      <div class="min-h-0 min-w-0 max-w-prose grow">
+      <div class="page-body min-h-0 min-w-0 grow">
         {{ .Content | emojify }}
       </div>
     </section>
-    <footer class="max-w-prose pt-8 print:hidden">
+    <footer class="pt-8 print:hidden">
       {{ partial "author.html" . }}
       {{ partial "sharing-links.html" . }}
       {{ partial "article-pagination.html" . }}
