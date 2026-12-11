@@ -7,10 +7,20 @@ hideTitle: true
 ## Publications
 
 {{< box
-    badge="In submission | [NUG 2026](https://sites.google.com/lbl.gov/nug-forum-2026/schedule) | [MQSF 2026](https://munich-quantum-software.github.io/mqsf/2026/program) | [QI 2026](https://www.qi2026.jp)"
+    badge="Preprint | [NUG 2026](https://youtu.be/6OHKnMScEso?t=5764) | [MQSF 2026](https://youtu.be/NafCFuJITqw?t=6332) | [QI 2026](https://www.qi2026.jp)"
     title="QuantumBenchPhase: A quantum simulation and benchmarking library for generating phase diagrams"
     subtitle="**Adam Godel**, Adrian Acosta, Maggie Bao, Connor Howe, Sarah Chehade, Vardaan Sahgal, Joan Étude Arrow, and Brian J. McDermott"
-    links="Poster | /files/QBP_MQSF_Poster.pdf" />}}
+    meta="arXiv:2612.15933"
+    bibtex=`@misc{godel2026quantumbenchphase,
+    author = {Godel, Adam and Acosta, Adrian and Bao, Maggie and Howe, Connor and Chehade, Sarah and Sahgal, Vardaan and Arrow, Joan Étude and McDermott, Brian J.},
+    title = {QuantumBenchPhase: A quantum simulation and benchmarking library for generating phase diagrams},
+    year = {2026},
+    eprint = {2612.15933},
+    archivePrefix = {arXiv},
+    primaryClass = {quant-ph},
+    url = {https://arxiv.org/abs/2612.15933},
+}`
+    links="PDF | https://arxiv.org/pdf/2612.15933, BibTeX | #bibtex, Code | https://github.com/Quantum-Solutions-Launchpad/Quantum-Bench-Phase, Docs | https://quantumbenchphase.org, Poster | /files/QBP_MQSF_Poster.pdf" />}}
 
 {{< box
     badge="To appear | [SOSP 2026 SRC First Place](https://src.acm.org/winners/2027) | [BU UROP Summer 2026](https://www.bu.edu/urop/files/2026/10/Event-Program-Map-2026-Final.pdf)"

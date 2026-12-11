@@ -10,7 +10,7 @@
     badge          One or more pills, separated by "|" and shown side by side:
                      badge="Best Paper | Under review".
                    Status pills (in progress, under review, submitted for
-                   review, to appear, accepted, ...) are auto-styled as a
+                   review, to appear, accepted, preprint, ...) are auto-styled as a
                    filled gray chip to set them apart from award pills.
                    Write a badge as a markdown-style link to make it
                    clickable (its text underlines on hover):
@@ -39,7 +39,7 @@
 */ -}}
 {{- $badge := .Get "badge" }}
 {{- $badgeBottom := eq (.Get "badgePosition") "bottom" }}
-{{- $statuses := slice "in progress" "under review" "in review" "submitted" "submitted for review" "in submission" "to appear" "accepted" "in preparation" "under revision" "in revision" }}
+{{- $statuses := slice "in progress" "under review" "in review" "submitted" "submitted for review" "in submission" "to appear" "accepted" "in preparation" "under revision" "in revision" "preprint" }}
 {{- $badges := slice }}
 {{- if $badge }}
 {{- range (split $badge "|") }}

@@ -1,0 +1,1061 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 460.8 295.2" class="qbp-hubbard-spin" role="img" aria-label="Heatmaps of the Hubbard model's staggered and uniform spin structure factors over filling and repulsion U, exact and from VQE, with the VQE's absolute error. The staggered factor rises at half filling (antiferromagnetic); one electron away from half filling the uniform factor jumps to its fully polarized value at large U (ferromagnetic), a jump the VQE makes at too small a U.">
+ <defs>
+  <style type="text/css">.qbp-hubbard-spin *{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g>
+  <g>
+   <path d="M 0 295.2 
+L 460.8 295.2 
+L 460.8 0 
+L 0 0 
+L 0 295.2 
+z
+" style="fill: none"/>
+  </g>
+  <g>
+   <g>
+    <path d="M 36.864 131.364 
+L 135.936 131.364 
+L 135.936 26.568 
+L 36.864 26.568 
+L 36.864 131.364 
+z
+" style="fill: none"/>
+   </g>
+   <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAVgAAAFsCAYAAACJh6H7AAAGuElEQVR4nO3dTY6bNQCAYednMhMoFWUBQoITwFU4ABtuwZKDsO2dWPYAZQESRUDbmQ6CDeugvorjPM8BRpbjvp9lN/k2Y4zHMaGvnn137iEAF+KnX5+PGW3PPQCAVQksQERgASL76g+v6vbxOGZ1GIcxo083T8eMfn78bczozXgzZvV68+e5h3BR7GABIgILEBFYgIjAAkRcci1ykfSPT8aTMaMvn8w5Z/ev5pyvX8bvY1avh0uuU9jBAkQEFiAisAARZ7Anunmcd8o+2M85ts8n/W7Gyz/mnK9X93OO61+bcw/gstjBAkQEFiAisAARgQWITHyazqk+OuymnLQvju/GjF5MOl8v7889At4XO1iAiMACRAQWIOIMdiG32zn/F/hnd6/HjG63d+ceAouzgwWICCxARGABIgILEHHJtZDjpJ/ms8Ocr6E+7l1y0bKDBYgILEBEYAEik57a8X/sJ31cfnz8a8xov3167iGwuEn/SQJcPoEFiAgsQERgASIuuRZymPTXtJ4c5/yiwazzxTrsYAEiAgsQEViAiDPYhewmPVK8vXs7ZjTrfLEOO1iAiMACRAQWICKwABGXXAvZbx7HjA7HhzGjWeeLddjBAkQEFiAisAARZ7ALmfW3S3Z3c551zjpfrMMOFiAisAARgQWICCxAxCXXid5u7ptPYmHbw7lHcFmssXXYwQJEBBYgIrAAEWewC7mZ9HG5vRtTmnW+WIclBhARWICIwAJEBBYg4pKL3PbOc5zrZOUDRAQWICKwABFnsOQ2N14dwHWygwWICCxARGABIgILEHHJtZBpX0O9m/M5Pu18sYw5Vz7AAgQWICKwABFnsOQ2e4edXCc7WICIwAJEBBYgIrAAEZdc9LwfmytlBwsQEViAiMACRJzBnuhhPDSfBFhjy7GDBYgILEBEYAEiAgsQcclFbjPpGw2gZuUDRAQWICKwABFnsPT2nuNcJysfICKwABGBBYgILEBEYAEiAgsQEViAiMACRHzRgJ4vGnCl7GABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiDi17TIbXae41wnKx9AYAEuix0sQERgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBYgIrAAEW80oHezM8tcJTtYgIjAAkQEFiDiDPZED+Oh+STAGluOHSxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxAxBsN6O08x7lOVj5ARGABIgILEBFYgIjAAkQEFiAisAARgQWI+KLBQt49nnsEl8V8UbODBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwAJF99Yfhv1XmOc51svIBIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisACRvZldxw8vfhwz+n58O2Y063x9/eE35x4C74kdLEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiB97OdH95k3zSYA1thw7WICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWACBBbgsdrAAEYEFiAgsQERgASICCxARWIDR+BsLEEGmH1Mp8AAAAABJRU5ErkJggg==" transform="scale(1 -1) translate(0 -104.832)" x="36.864" y="-26.496" width="99.072" height="104.832"/>
+   <g>
+    <g>
+     <g>
+      <defs>
+       <path id="qbp-hubbard-spin-m61fefa6d44" d="M 0 0 
+L 0 3 
+" style="stroke: #333333; stroke-width: 0.7"/>
+      </defs>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m61fefa6d44" x="42.368" y="131.364" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m61fefa6d44" x="64.384" y="131.364" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m61fefa6d44" x="86.4" y="131.364" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m61fefa6d44" x="108.416" y="131.364" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m61fefa6d44" x="130.432" y="131.364" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g>
+    <g>
+     <g>
+      <defs>
+       <path id="qbp-hubbard-spin-m94d8ccbc0d" d="M 0 0 
+L -3 0 
+" style="stroke: #333333; stroke-width: 0.7"/>
+      </defs>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m94d8ccbc0d" x="36.864" y="130.717111" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: end; fill: #333333" x="30.364" y="133.586486" transform="rotate(-0 30.364 133.586486)">0</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m94d8ccbc0d" x="36.864" y="104.841556" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: end; fill: #333333" x="30.364" y="107.710931" transform="rotate(-0 30.364 107.710931)">20</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m94d8ccbc0d" x="36.864" y="78.966" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: end; fill: #333333" x="30.364" y="81.835375" transform="rotate(-0 30.364 81.835375)">40</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m94d8ccbc0d" x="36.864" y="53.090444" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: end; fill: #333333" x="30.364" y="55.959819" transform="rotate(-0 30.364 55.959819)">60</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m94d8ccbc0d" x="36.864" y="27.214889" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: end; fill: #333333" x="30.364" y="30.084264" transform="rotate(-0 30.364 30.084264)">80</text>
+     </g>
+    </g>
+    <g>
+     <text style="font-size: 9px;  text-anchor: middle; fill: #333333" x="18.590563" y="78.966" transform="rotate(-90 18.590563 78.966)"><tspan font-style="italic">U</tspan></text>
+    </g>
+   </g>
+   <g>
+    <path d="M 36.864 131.364 
+L 36.864 26.568 
+" style="fill: none; stroke: #333333; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g>
+    <path d="M 135.936 131.364 
+L 135.936 26.568 
+" style="fill: none; stroke: #333333; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g>
+    <path d="M 36.864 131.364 
+L 135.936 131.364 
+" style="fill: none; stroke: #333333; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g>
+    <path d="M 36.864 26.568 
+L 135.936 26.568 
+" style="fill: none; stroke: #333333; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g>
+    <text style="font-weight: 700; font-size: 7px;  fill: #333333" transform="translate(88.181172 86.353734) rotate(-90)">AFM</text>
+   </g>
+   <g>
+    <text style="font-weight: 700; font-size: 7px;  fill: #ffffff" transform="translate(55.157172 84.216) rotate(-90)">PM</text>
+   </g>
+   <g>
+    <text style="font-weight: 700; font-size: 7px;  fill: #ffffff" transform="translate(121.205172 84.216) rotate(-90)">PM</text>
+   </g>
+   <g>
+    <text style="font-weight: 700; font-size: 9.5px;  text-anchor: middle; fill: #333333" x="86.4" y="21.568" transform="rotate(-0 86.4 21.568)">Exact</text>
+   </g>
+  </g>
+  <g>
+   <g>
+    <path d="M 152.064 131.364 
+L 251.136 131.364 
+L 251.136 26.568 
+L 152.064 26.568 
+L 152.064 131.364 
+z
+" style="fill: none"/>
+   </g>
+   <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAVgAAAFsCAYAAACJh6H7AAAFjElEQVR4nO3doW5UURRA0TvlZUpwRZI6cHUYFL9S1S/jV+oRJMi66oJqk0nDoOoqZ+fdzqz1AS8nJy87x93NGGM/JnR1cb32CLCK581u2s0v++2Y0e8/P8aMztYeAOBYCSxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxAZKk+DC++f/g85TJuH+/WHoEj54IFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiHjRgNzNl79Tbvn215jSst+uPQIH4oIFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiHjR4Ijc736uPcKrPn38NmY0674ut1/XHoEDccECRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRLxocESedg9jRufvn8eMZt3X2K49AIfiggWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWIeNGA3HL+z5Y5SS5YgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIgXDchtlr0tc5JcsAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARLxqQO/OXcaJcsAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkSW6sPwYvPOLjhNLliAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILIDAArwtLliAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILIDAArwtLliAiMACRAQWICKwABGBBYgILMBo/AcgWh/yvASflQAAAABJRU5ErkJggg==" transform="scale(1 -1) translate(0 -104.832)" x="152.064" y="-26.496" width="99.072" height="104.832"/>
+   <g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m61fefa6d44" x="157.568" y="131.364" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m61fefa6d44" x="179.584" y="131.364" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m61fefa6d44" x="201.6" y="131.364" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m61fefa6d44" x="223.616" y="131.364" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m61fefa6d44" x="245.632" y="131.364" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m94d8ccbc0d" x="152.064" y="130.717111" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m94d8ccbc0d" x="152.064" y="104.841556" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m94d8ccbc0d" x="152.064" y="78.966" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m94d8ccbc0d" x="152.064" y="53.090444" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m94d8ccbc0d" x="152.064" y="27.214889" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g>
+    <path d="M 152.064 131.364 
+L 152.064 26.568 
+" style="fill: none; stroke: #333333; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g>
+    <path d="M 251.136 131.364 
+L 251.136 26.568 
+" style="fill: none; stroke: #333333; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g>
+    <path d="M 152.064 131.364 
+L 251.136 131.364 
+" style="fill: none; stroke: #333333; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g>
+    <path d="M 152.064 26.568 
+L 251.136 26.568 
+" style="fill: none; stroke: #333333; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g>
+    <text style="font-weight: 700; font-size: 9.5px;  text-anchor: middle; fill: #333333" x="201.6" y="21.568" transform="rotate(-0 201.6 21.568)">VQE</text>
+   </g>
+  </g>
+  <g>
+   <g>
+    <path d="M 255.744 131.364 
+L 261.7344 131.364 
+L 261.7344 26.568 
+L 255.744 26.568 
+L 255.744 131.364 
+z
+" style="fill: none"/>
+   </g>
+   <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAABUAAAFsCAYAAAAjTfIrAAAB2klEQVR4nO2c0Q0lIQwDwZm9Iq7/Ou9dE84HsqcAS4lsAmiX++f7+ztm5BZ8S5TRl1z+vQSXrw1RdCe4fG2IMvoTXL42RFGz74Zsn1JL2WFu8g5FG6LMSY6pNkRp9u0wJzn7dOmzQ7altCEKv44TM8zpKdoM2T6llrJDe2qH79dLWTPMwpqih3Yop9PUDHOTLaUNUebc4PK1IQr1qRvmJvuU7PK1IQpqT82w0NKT7tOvPnWDotdTpjF1A9GW0oYoo+TytSFKs2+H7J5CY+qGnvjskB1TbYiS3VO4v+DytSFKLxHs8HVEu6E+tcOXPU7UceKG7B2KNkShPXXDNPtuyPYpo55OzDCnPTXDV5+6oacTO2SPaHrZZYdsS2lDlI4TO/Rmwg7Z2Yf7L7h8bYiSbSltiILqUzNk30zQmNqhMbWDuvS5odm3w0zyiCZ7mmpDlGxLaUOUjhM7qNl3w5CcfWopO4iOaDNo2lMz3PrUDfI/L3UeGid3ksvXhijtqR0W3v0+71hKG6Jk+5S78D+D7IrnJVHuwgf9siuel0SpT+1wFl6vkF3xvCTKXfigX++UfxZ+45Rd8bwkym1M3XAWXgSRXfG8JEp7aofs7HO+PlJthu767NCl77j5D6fTJ6+qn8B1AAAAAElFTkSuQmCC" transform="scale(1 -1) translate(0 -104.832)" x="255.744" y="-26.496" width="6.048" height="104.832"/>
+   <g/>
+   <g>
+    <g>
+     <g>
+      <defs>
+       <path id="qbp-hubbard-spin-mb0727209ac" d="M 0 0 
+L 2 0 
+" style="stroke: #333333; stroke-width: 0.6"/>
+      </defs>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-mb0727209ac" x="261.7344" y="129.782377" style="fill: #333333; stroke: #333333; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 7.5px;  text-anchor: start; fill: #333333" x="265.2344" y="132.472416" transform="rotate(-0 265.2344 132.472416)">0.8</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-mb0727209ac" x="261.7344" y="101.313154" style="fill: #333333; stroke: #333333; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 7.5px;  text-anchor: start; fill: #333333" x="265.2344" y="104.003193" transform="rotate(-0 265.2344 104.003193)">1.2</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-mb0727209ac" x="261.7344" y="72.843932" style="fill: #333333; stroke: #333333; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 7.5px;  text-anchor: start; fill: #333333" x="265.2344" y="75.533971" transform="rotate(-0 265.2344 75.533971)">1.6</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-mb0727209ac" x="261.7344" y="44.37471" style="fill: #333333; stroke: #333333; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 7.5px;  text-anchor: start; fill: #333333" x="265.2344" y="47.064749" transform="rotate(-0 265.2344 47.064749)">2.0</text>
+     </g>
+    </g>
+    <g>
+     <text style="font-size: 8.5px;  text-anchor: middle; fill: #333333" x="287.922838" y="78.966" transform="rotate(-90 287.922838 78.966)"><tspan font-style="italic">S</tspan><tspan dy="0.3em" font-size="0.75em">stag</tspan></text>
+    </g>
+   </g>
+   <g/>
+   <g>
+    <path d="M 255.744 131.364 
+L 258.7392 131.364 
+L 261.7344 131.364 
+L 261.7344 26.568 
+L 258.7392 26.568 
+L 255.744 26.568 
+L 255.744 131.364 
+z
+" style="fill: none; stroke: #333333; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+  </g>
+  <g>
+   <g>
+    <path d="M 313.344 131.364 
+L 412.416 131.364 
+L 412.416 26.568 
+L 313.344 26.568 
+L 313.344 131.364 
+z
+" style="fill: none"/>
+   </g>
+   <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAVgAAAFsCAYAAACJh6H7AAAGK0lEQVR4nO3dMY4cVRRA0V/TM7YFkldAzEpYAJlNTkxGwgJIyIjZASERCYETAhbBZJacMbLNDHJ3kxGRlOSr+l1zTt6tr9+lWy/qt5ze3J4HMI/TcUzr6rD1CS7K1dYHANgrgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWIXFdfvFfn13+OWZ1//XnM6Hx3N2a0PH8+ZrR88eWY1fLZ51sf4aKYYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiNhrsyPvf/hgz+uTbb8aM3v/w45jRpxNvNGAdEyxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxAxEaDtW6ejFn98vvt1kf4Xy/evR0zmvW+Xt483foIfCQmWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIjQYrLdfzXtmrv+7HjF68vRszmvW+vnr6bOsj8JGYYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEi8/49/6wON1uf4PL8/W7rE1wWz9humGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIjYarHVwZas9PKz/zGPmGdsNEyxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxAxN/zr7V4J632cL/+M7ADagEQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQsdGA3vHoltewNWM3TLAAEYEFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBYgIrAAERsN1rryTlrtdFr/mcfMM7YbagEQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQsdFgRw7L1ie4LO6LmgkWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWIGKjAb0PH9wyj5IJFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiBio8Fai3cSMc/YbqgFQERgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQMRGgx25WZatj3BR3Bc1EyxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABBBbgsphgASICCxARWICIwAJEBBYgIrAAkeX05vZcffku/XM/pvXk2ZjR6afvx4yuvv5uTMkzthsmWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWIDIdfXF8J/j0WXwKJlgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASI2Gqx1dUh+CPCM7Y8JFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQUQWIDLYoIFiAgsQERgASICCxARWICIwAKMxr/CVEARwEHBawAAAABJRU5ErkJggg==" transform="scale(1 -1) translate(0 -104.832)" x="313.344" y="-26.496" width="99.072" height="104.832"/>
+   <g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m61fefa6d44" x="318.848" y="131.364" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m61fefa6d44" x="340.864" y="131.364" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m61fefa6d44" x="362.88" y="131.364" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m61fefa6d44" x="384.896" y="131.364" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m61fefa6d44" x="406.912" y="131.364" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m94d8ccbc0d" x="313.344" y="130.717111" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m94d8ccbc0d" x="313.344" y="104.841556" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m94d8ccbc0d" x="313.344" y="78.966" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m94d8ccbc0d" x="313.344" y="53.090444" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m94d8ccbc0d" x="313.344" y="27.214889" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g>
+    <path d="M 313.344 131.364 
+L 313.344 26.568 
+" style="fill: none; stroke: #333333; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g>
+    <path d="M 412.416 131.364 
+L 412.416 26.568 
+" style="fill: none; stroke: #333333; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g>
+    <path d="M 313.344 131.364 
+L 412.416 131.364 
+" style="fill: none; stroke: #333333; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g>
+    <path d="M 313.344 26.568 
+L 412.416 26.568 
+" style="fill: none; stroke: #333333; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g>
+    <text style="font-weight: 700; font-size: 9.5px;  text-anchor: middle; fill: #333333" x="362.88" y="21.568" transform="rotate(-0 362.88 21.568)">VQE error</text>
+   </g>
+  </g>
+  <g>
+   <g>
+    <path d="M 417.024 131.364 
+L 423.0144 131.364 
+L 423.0144 26.568 
+L 417.024 26.568 
+L 417.024 131.364 
+z
+" style="fill: none"/>
+   </g>
+   <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAABUAAAFsCAYAAAAjTfIrAAABp0lEQVR4nO2awY0EQQgDOVT5x3jvC2Fn6L4kzGNlVwCWQDbQo/k5f7+3xLRa8LtEqTPe5R/j8ntDFG9L9YYodeNTMST7cvD2KTWvcfm9IUrNY1x+b4hy3/hUDMm+HLxXNBl9ckhM5ZCeyiE9lcO1Ps/Jhxk5JKZyqLxO1ODtU2IpOXhbqjdE8X7w9oYoyb4cvLOPd/m9IUpiKoe8+ORQb35vEIP3PMW7/N4QJetEDjUZfWLIi08O3tknMZVDeiqH/IUkB+91QmIqB+9t2huixKdySE/l4J197rnG5feGKDffT9VwX+errzdEiU/l4O1TYik53MmKFkN8Kgfv0dcbonj7lDuxlBgqPVXDyehTw8SnahjrUxLv8ntDlMkHRDWc9FQN3tkn21QO3pbqDVHSUzlkncjB26dknchhwVH1PZbqDVHmOse0N0RJT+VwvC31JqZqSEzlkBUth6msaDF4+5STdaKGNzFVg3dMe0MU77OHx7r83hAlMZXDJz5Vw3OcY9obonjPU7zL7w1RPrn61OB99fWGKMm+HLxXNLn65JCYyiEvvlLzDwOc6wlJkhT0AAAAAElFTkSuQmCC" transform="scale(1 -1) translate(0 -104.832)" x="417.024" y="-26.496" width="6.048" height="104.832"/>
+   <g/>
+   <g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-mb0727209ac" x="423.0144" y="131.364" style="fill: #333333; stroke: #333333; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 7.5px;  text-anchor: start; fill: #333333" x="426.5144" y="134.054039" transform="rotate(-0 426.5144 134.054039)">0.00</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-mb0727209ac" x="423.0144" y="92.039229" style="fill: #333333; stroke: #333333; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 7.5px;  text-anchor: start; fill: #333333" x="426.5144" y="94.729268" transform="rotate(-0 426.5144 94.729268)">0.25</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-mb0727209ac" x="423.0144" y="52.714458" style="fill: #333333; stroke: #333333; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 7.5px;  text-anchor: start; fill: #333333" x="426.5144" y="55.404497" transform="rotate(-0 426.5144 55.404497)">0.50</text>
+     </g>
+    </g>
+    <g>
+     <text style="font-size: 8.5px;  text-anchor: middle; fill: #333333" x="453.207525" y="78.966" transform="rotate(-90 453.207525 78.966)">abs. error</text>
+    </g>
+   </g>
+   <g/>
+   <g>
+    <path d="M 417.024 131.364 
+L 420.0192 131.364 
+L 423.0144 131.364 
+L 423.0144 26.568 
+L 420.0192 26.568 
+L 417.024 26.568 
+L 417.024 131.364 
+z
+" style="fill: none; stroke: #333333; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+  </g>
+  <g>
+   <g>
+    <path d="M 36.864 265.68 
+L 135.936 265.68 
+L 135.936 160.884 
+L 36.864 160.884 
+L 36.864 265.68 
+z
+" style="fill: none"/>
+   </g>
+   <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAVgAAAFsCAYAAACJh6H7AAAFHUlEQVR4nO3XwQ1BQRRA0SGIKEEjSrFRmQ6UYakhW5pw8+fLORW8vMzczGwO+/NnTOhyuo4Zvd6PMSs7sy9nbC7bpQcA+FcCCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBYgIrAAAguwLl6wABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEVgAgQVYl93SA/A7z/ucH5LjbUzJvqjNeSMB/oDAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQUQWIB18YIFiAgsQERgASICCxARWICIwAKMxhdWuROAEs+EFAAAAABJRU5ErkJggg==" transform="scale(1 -1) translate(0 -104.832)" x="36.864" y="-160.992" width="99.072" height="104.832"/>
+   <g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m61fefa6d44" x="42.368" y="265.68" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: middle; fill: #333333" x="42.368" y="277.91875" transform="rotate(-0 42.368 277.91875)">0</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m61fefa6d44" x="64.384" y="265.68" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: middle; fill: #333333" x="64.384" y="277.91875" transform="rotate(-0 64.384 277.91875)">2</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m61fefa6d44" x="86.4" y="265.68" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: middle; fill: #333333" x="86.4" y="277.91875" transform="rotate(-0 86.4 277.91875)">4</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m61fefa6d44" x="108.416" y="265.68" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: middle; fill: #333333" x="108.416" y="277.91875" transform="rotate(-0 108.416 277.91875)">6</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m61fefa6d44" x="130.432" y="265.68" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: middle; fill: #333333" x="130.432" y="277.91875" transform="rotate(-0 130.432 277.91875)">8</text>
+     </g>
+    </g>
+    <g>
+     <text style="font-size: 9px;  text-anchor: middle; fill: #333333" x="86.4" y="287.042344" transform="rotate(-0 86.4 287.042344)"><tspan font-style="italic">N</tspan><tspan dy="0.3em" font-size="0.75em">occ</tspan></text>
+    </g>
+   </g>
+   <g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m94d8ccbc0d" x="36.864" y="265.033111" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: end; fill: #333333" x="30.364" y="267.902486" transform="rotate(-0 30.364 267.902486)">0</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m94d8ccbc0d" x="36.864" y="239.157556" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: end; fill: #333333" x="30.364" y="242.026931" transform="rotate(-0 30.364 242.026931)">20</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m94d8ccbc0d" x="36.864" y="213.282" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: end; fill: #333333" x="30.364" y="216.151375" transform="rotate(-0 30.364 216.151375)">40</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m94d8ccbc0d" x="36.864" y="187.406444" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: end; fill: #333333" x="30.364" y="190.275819" transform="rotate(-0 30.364 190.275819)">60</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m94d8ccbc0d" x="36.864" y="161.530889" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: end; fill: #333333" x="30.364" y="164.400264" transform="rotate(-0 30.364 164.400264)">80</text>
+     </g>
+    </g>
+    <g>
+     <text style="font-size: 9px;  text-anchor: middle; fill: #333333" x="18.590563" y="213.282" transform="rotate(-90 18.590563 213.282)"><tspan font-style="italic">U</tspan></text>
+    </g>
+   </g>
+   <g>
+    <path d="M 36.864 265.68 
+L 36.864 160.884 
+" style="fill: none; stroke: #333333; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g>
+    <path d="M 135.936 265.68 
+L 135.936 160.884 
+" style="fill: none; stroke: #333333; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g>
+    <path d="M 36.864 265.68 
+L 135.936 265.68 
+" style="fill: none; stroke: #333333; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g>
+    <path d="M 36.864 160.884 
+L 135.936 160.884 
+" style="fill: none; stroke: #333333; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g>
+    <text style="font-weight: 700; font-size: 7px;  fill: #333333" transform="translate(77.173172 183.403125) rotate(-90)">FM</text>
+   </g>
+   <g>
+    <text style="font-weight: 700; font-size: 7px;  fill: #333333" transform="translate(99.189172 183.403125) rotate(-90)">FM</text>
+   </g>
+  </g>
+  <g>
+   <g>
+    <path d="M 152.064 265.68 
+L 251.136 265.68 
+L 251.136 160.884 
+L 152.064 160.884 
+L 152.064 265.68 
+z
+" style="fill: none"/>
+   </g>
+   <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAVgAAAFsCAYAAACJh6H7AAAF2ElEQVR4nO3dMWqUQRiA4fmziWKEoI1gEGwUG7GwySW0EwLmOl5G8AwWgkUaL6ClhbYWEbFYq/Qu5GVnk+c5wDIM7LsfW8y33Do4Xo8JnRyejhmdX7wfs3Jn1+O+vi1fxqyerF+OGZ1P+r3c2/YBAK4rgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxAZL/6YLj0/O7rOS9jylc4xng8Xmz7CFwREyxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxAxEaDDZ0cno5ZvXp4b8zo19/7Y0ZHB3OuNPj44/eY1cX4s+0j7BQTLEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEDERoMNHS63x6zOnn0fM/rw9dGY0Zunc97X558Pxqwu5lwCMS0TLEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEDERoMNrcYyZnX89mjM6M67OZ/Bn/W+xqdtH4CrYoIFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiNhosOmFLX6TNrVa5txoMKvVMu/WDDajFgARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARGw3I7XugnxvKBAsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEEFmC32GiwodXieX7g//iLACAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiBiowG51d7aLXMjmWABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYAIEF2C0mWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQGS/+mC4tBprl8GNZIIFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBZAYAF2iwkWICKwABGBBYgILEBEYAEiAgswGv8Ay+YpLSWLrVoAAAAASUVORK5CYII=" transform="scale(1 -1) translate(0 -104.832)" x="152.064" y="-160.992" width="99.072" height="104.832"/>
+   <g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m61fefa6d44" x="157.568" y="265.68" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: middle; fill: #333333" x="157.568" y="277.91875" transform="rotate(-0 157.568 277.91875)">0</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m61fefa6d44" x="179.584" y="265.68" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: middle; fill: #333333" x="179.584" y="277.91875" transform="rotate(-0 179.584 277.91875)">2</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m61fefa6d44" x="201.6" y="265.68" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: middle; fill: #333333" x="201.6" y="277.91875" transform="rotate(-0 201.6 277.91875)">4</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m61fefa6d44" x="223.616" y="265.68" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: middle; fill: #333333" x="223.616" y="277.91875" transform="rotate(-0 223.616 277.91875)">6</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m61fefa6d44" x="245.632" y="265.68" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: middle; fill: #333333" x="245.632" y="277.91875" transform="rotate(-0 245.632 277.91875)">8</text>
+     </g>
+    </g>
+    <g>
+     <text style="font-size: 9px;  text-anchor: middle; fill: #333333" x="201.6" y="287.042344" transform="rotate(-0 201.6 287.042344)"><tspan font-style="italic">N</tspan><tspan dy="0.3em" font-size="0.75em">occ</tspan></text>
+    </g>
+   </g>
+   <g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m94d8ccbc0d" x="152.064" y="265.033111" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m94d8ccbc0d" x="152.064" y="239.157556" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m94d8ccbc0d" x="152.064" y="213.282" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m94d8ccbc0d" x="152.064" y="187.406444" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m94d8ccbc0d" x="152.064" y="161.530889" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g>
+    <path d="M 152.064 265.68 
+L 152.064 160.884 
+" style="fill: none; stroke: #333333; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g>
+    <path d="M 251.136 265.68 
+L 251.136 160.884 
+" style="fill: none; stroke: #333333; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g>
+    <path d="M 152.064 265.68 
+L 251.136 265.68 
+" style="fill: none; stroke: #333333; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g>
+    <path d="M 152.064 160.884 
+L 251.136 160.884 
+" style="fill: none; stroke: #333333; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+  </g>
+  <g>
+   <g>
+    <path d="M 255.744 265.68 
+L 261.7344 265.68 
+L 261.7344 160.884 
+L 255.744 160.884 
+L 255.744 265.68 
+z
+" style="fill: none"/>
+   </g>
+   <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAABUAAAFsCAYAAAAjTfIrAAAB2UlEQVR4nO2dwXHEMAwDKXCVItJ/nXGaAB8aYgvYGWmAo+3z6c7P/f3KjNzCt6S07uLla0LKOSxeviak6PTi5WtCSutn8/KVmrphd6Q0ISU5tUOfXPaYoWtz90lN7dCVmpohH312SE7twLd6nHTlhtcMuyOlCSnJqR2yp3a43+aHsvSAV3ZjvSSFjGg39ElOzdB1Vtf0JFJm6LM5UpqQkj21A0pOzTCwpfVQTW8i5QZlnLihV9dUE1JITt3QWh2pTk3dkD21A6trqgkpueOzw+7us3v5mpDC+RYvXxNSdj9E0ISUu3pEk0jZ4aamblDGiRty2WMHVnefTk3dsDtSmpDSyt2JGbqyp2a4q3NK7k7skBFthzzsskNyaof14+RbPE01ISU1tQPnb3GkNCElObUD2pxT8hDBDqmpHXbXVBNStHpPSU3t0L05UpqQkhFth+TUDsvHiVZ/zaEJKc3mSGlCSnJqB5Hum0G9eU85iZQb5D8Jqt6JlCakDBzPX+8sXxNSsqd2GDj3uxKp3Xt6c8aMGc7AC/2yG+slKbtzSg0cNCG7sV6ScgZe6JfdWC9JqYGfccpurJeknHTfDTVwIogeqimbl68JKampHermfyTMkEtJO+z+PP0Hx+0nr+/mYfIAAAAASUVORK5CYII=" transform="scale(1 -1) translate(0 -104.832)" x="255.744" y="-160.992" width="6.048" height="104.832"/>
+   <g/>
+   <g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-mb0727209ac" x="261.7344" y="265.68" style="fill: #333333; stroke: #333333; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 7.5px;  text-anchor: start; fill: #333333" x="265.2344" y="268.370039" transform="rotate(-0 265.2344 268.370039)">0</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-mb0727209ac" x="261.7344" y="237.7344" style="fill: #333333; stroke: #333333; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 7.5px;  text-anchor: start; fill: #333333" x="265.2344" y="240.424439" transform="rotate(-0 265.2344 240.424439)">1</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-mb0727209ac" x="261.7344" y="209.7888" style="fill: #333333; stroke: #333333; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 7.5px;  text-anchor: start; fill: #333333" x="265.2344" y="212.478839" transform="rotate(-0 265.2344 212.478839)">2</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-mb0727209ac" x="261.7344" y="181.8432" style="fill: #333333; stroke: #333333; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 7.5px;  text-anchor: start; fill: #333333" x="265.2344" y="184.533239" transform="rotate(-0 265.2344 184.533239)">3</text>
+     </g>
+    </g>
+    <g>
+     <text style="font-size: 8.5px;  text-anchor: middle; fill: #333333" x="281.502525" y="213.282" transform="rotate(-90 281.502525 213.282)"><tspan font-style="italic">S</tspan><tspan dy="0.3em" font-size="0.75em">total</tspan></text>
+    </g>
+   </g>
+   <g/>
+   <g>
+    <path d="M 255.744 265.68 
+L 258.7392 265.68 
+L 261.7344 265.68 
+L 261.7344 160.884 
+L 258.7392 160.884 
+L 255.744 160.884 
+L 255.744 265.68 
+z
+" style="fill: none; stroke: #333333; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+  </g>
+  <g>
+   <g>
+    <path d="M 313.344 265.68 
+L 412.416 265.68 
+L 412.416 160.884 
+L 313.344 160.884 
+L 313.344 265.68 
+z
+" style="fill: none"/>
+   </g>
+   <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAVgAAAFsCAYAAACJh6H7AAAFyElEQVR4nO3dPWqUURSA4Zsw2KVVsBFcgwuwyQ7ch2uwFaxEXIGFpbWdYmchWGnhDxbigOACMjNikQV8kNe5M3mePh+XU7wcUsw52a6/7QYwjd2v72NWJ7fu7PsJB+V03w8AOFYCCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWIDIqvowXNq+fz3lME7vnY8Z7T5/GLPyWwTL2GABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIi4aLLR9+2pM68/vMaOLN+/GjFY/f+z7CRw5GyxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxAxEWDI7ka8M+Xxy/GjG7ePhszWk86r7sPH+z7CVwRGyxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxAxEWDpS42Y1ZPPq3HjB6d3RgzmnVezzYX+34CV8QGCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxBx0WApvza/fGSb3fI/giNggwWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWICCxARGABIgILEBFYgIjAAkQEFiAisAARgQWIuGiwlIsGy0e2ddGA68kGCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQERgAQQW4LC4aEBu66IB15R/EQBEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBYgIrAAEYEFiAgsQERgASICCxARWICIwAJEBBYgsqo+DJc2m51hcC3ZYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsgsACHxQYLEBFYgIjAAkQEFiAisAARgQWIrKoP8/89X3+ccuxf75+PGc06r+3Lp/t+AlfEBgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILEBEYAEiAgsQEViAiMACRAQWICKwABGBBYgILIDAAhwWGyxARGABIgILEBFYgIjAAkQEFmA0/gJ7nUEwwG18XAAAAABJRU5ErkJggg==" transform="scale(1 -1) translate(0 -104.832)" x="313.344" y="-160.992" width="99.072" height="104.832"/>
+   <g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m61fefa6d44" x="318.848" y="265.68" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: middle; fill: #333333" x="318.848" y="277.91875" transform="rotate(-0 318.848 277.91875)">0</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m61fefa6d44" x="340.864" y="265.68" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: middle; fill: #333333" x="340.864" y="277.91875" transform="rotate(-0 340.864 277.91875)">2</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m61fefa6d44" x="362.88" y="265.68" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: middle; fill: #333333" x="362.88" y="277.91875" transform="rotate(-0 362.88 277.91875)">4</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m61fefa6d44" x="384.896" y="265.68" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: middle; fill: #333333" x="384.896" y="277.91875" transform="rotate(-0 384.896 277.91875)">6</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m61fefa6d44" x="406.912" y="265.68" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: middle; fill: #333333" x="406.912" y="277.91875" transform="rotate(-0 406.912 277.91875)">8</text>
+     </g>
+    </g>
+    <g>
+     <text style="font-size: 9px;  text-anchor: middle; fill: #333333" x="362.88" y="287.042344" transform="rotate(-0 362.88 287.042344)"><tspan font-style="italic">N</tspan><tspan dy="0.3em" font-size="0.75em">occ</tspan></text>
+    </g>
+   </g>
+   <g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m94d8ccbc0d" x="313.344" y="265.033111" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m94d8ccbc0d" x="313.344" y="239.157556" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m94d8ccbc0d" x="313.344" y="213.282" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m94d8ccbc0d" x="313.344" y="187.406444" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-m94d8ccbc0d" x="313.344" y="161.530889" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g>
+    <path d="M 313.344 265.68 
+L 313.344 160.884 
+" style="fill: none; stroke: #333333; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g>
+    <path d="M 412.416 265.68 
+L 412.416 160.884 
+" style="fill: none; stroke: #333333; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g>
+    <path d="M 313.344 265.68 
+L 412.416 265.68 
+" style="fill: none; stroke: #333333; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g>
+    <path d="M 313.344 160.884 
+L 412.416 160.884 
+" style="fill: none; stroke: #333333; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+  </g>
+  <g>
+   <g>
+    <path d="M 417.024 265.68 
+L 423.0144 265.68 
+L 423.0144 160.884 
+L 417.024 160.884 
+L 417.024 265.68 
+z
+" style="fill: none"/>
+   </g>
+   <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAABUAAAFsCAYAAAAjTfIrAAABrUlEQVR4nO2awW0EMQwDHWL6rzHvlHC7ttME9TiQUwABCaQkL/bn/P3eZUZuwe8SZZ0dXL4mRFnnBJevCVHqUzusm+xTGlM7ZFtKE6Ks/QaXrwlR1n6Cy9eEKPdN9imNqR26ou3Q0WeHZt8O2T0lu3xNiHLbUzf0w4wdmn07rL5Ocie/JkTJtpQmROnos0P2K5rG1A6NqR3aUzs0+3bIfvGx3uTyNSFKR58d2lM7dJ3YYe3keUr240wTojSmdsiOqSZEaU/tkP4X0uk6MUNjaoeuaDtk+5Ts8jUhSmNqh3tusKU0IcrtR1k33Df5lKSWskO2pTQhSn1qh7u7os2Q7VM6+uyQbSlNiHJ3V7QZVnvqhhN9SrJrKTfsXn1uaE/tsPsB0Q0nuqc0pnboirZDfWqH7J6SPfk1IUq2pTQhSteJHQZsupTu05ucfbLL14QoJ7p8TYjy1qduaPbtkL2i2avrxAzZltKEKKfrxA1vs++G7OzTC8UOT0efG7JjqglRPtE+5Rn4iiC/5PoiUTr67NCe2uHTdeKG7FOSxtQOXdF2yL76NCFKs2+H7BffP4gR6wlyA8KvAAAAAElFTkSuQmCC" transform="scale(1 -1) translate(0 -104.832)" x="417.024" y="-160.992" width="6.048" height="104.832"/>
+   <g/>
+   <g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-mb0727209ac" x="423.0144" y="265.68" style="fill: #333333; stroke: #333333; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 7.5px;  text-anchor: start; fill: #333333" x="426.5144" y="268.370039" transform="rotate(-0 426.5144 268.370039)">0</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-mb0727209ac" x="423.0144" y="230.748" style="fill: #333333; stroke: #333333; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 7.5px;  text-anchor: start; fill: #333333" x="426.5144" y="233.438039" transform="rotate(-0 426.5144 233.438039)">1</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-mb0727209ac" x="423.0144" y="195.816" style="fill: #333333; stroke: #333333; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 7.5px;  text-anchor: start; fill: #333333" x="426.5144" y="198.506039" transform="rotate(-0 426.5144 198.506039)">2</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hubbard-spin-mb0727209ac" x="423.0144" y="160.884" style="fill: #333333; stroke: #333333; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 7.5px;  text-anchor: start; fill: #333333" x="426.5144" y="163.574039" transform="rotate(-0 426.5144 163.574039)">3</text>
+     </g>
+    </g>
+    <g>
+     <text style="font-size: 8.5px;  text-anchor: middle; fill: #333333" x="442.782525" y="213.282" transform="rotate(-90 442.782525 213.282)">abs. error</text>
+    </g>
+   </g>
+   <g/>
+   <g>
+    <path d="M 417.024 265.68 
+L 420.0192 265.68 
+L 423.0144 265.68 
+L 423.0144 160.884 
+L 420.0192 160.884 
+L 417.024 160.884 
+L 417.024 265.68 
+z
+" style="fill: none; stroke: #333333; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+  </g>
+ </g>
+</svg>

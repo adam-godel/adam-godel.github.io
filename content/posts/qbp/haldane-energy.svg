@@ -1,0 +1,590 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 460.8 272.16" class="qbp-haldane-energy" role="img" aria-label="Four heatmaps of the Haldane model's ground-state energy over flux phi and mass M: the exact surface, the VQE surface on the same color scale, which looks nearly identical, and the absolute errors of VQE, up to about 1.5, and of DMRG, up to about 0.16.">
+ <defs>
+  <style type="text/css">.qbp-haldane-energy *{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g>
+  <g>
+   <path d="M 0 272.16 
+L 460.8 272.16 
+L 460.8 0 
+L 0 0 
+L 0 272.16 
+z
+" style="fill: none"/>
+  </g>
+  <g>
+   <g>
+    <path d="M 91.08 119.52 
+L 193.32 119.52 
+L 193.32 17.28 
+L 91.08 17.28 
+L 91.08 119.52 
+z
+" style="fill: none"/>
+   </g>
+   <image xlink:href="data:image/png;base64,
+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" transform="scale(1 -1) translate(0 -102.24)" x="91.008" y="-16.992" width="102.24" height="102.24"/>
+   <g>
+    <g>
+     <g>
+      <defs>
+       <path id="qbp-haldane-energy-m61fefa6d44" d="M 0 0 
+L 0 3 
+" style="stroke: #333333; stroke-width: 0.7"/>
+      </defs>
+      <g>
+       <use xlink:href="#qbp-haldane-energy-m61fefa6d44" x="96.76" y="119.52" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-haldane-energy-m61fefa6d44" x="142.2" y="119.52" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-haldane-energy-m61fefa6d44" x="187.64" y="119.52" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g>
+    <g>
+     <g>
+      <defs>
+       <path id="qbp-haldane-energy-m94d8ccbc0d" d="M 0 0 
+L -3 0 
+" style="stroke: #333333; stroke-width: 0.7"/>
+      </defs>
+      <g>
+       <use xlink:href="#qbp-haldane-energy-m94d8ccbc0d" x="91.08" y="107.723077" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: end; fill: #333333" x="84.58" y="110.592452" transform="rotate(-0 84.58 110.592452)">−5</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-haldane-energy-m94d8ccbc0d" x="91.08" y="68.4" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: end; fill: #333333" x="84.58" y="71.269375" transform="rotate(-0 84.58 71.269375)">0</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-haldane-energy-m94d8ccbc0d" x="91.08" y="29.076923" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: end; fill: #333333" x="84.58" y="31.946298" transform="rotate(-0 84.58 31.946298)">5</text>
+     </g>
+    </g>
+    <g>
+     <text style="font-size: 9px;  text-anchor: middle; fill: #333333" x="72.582812" y="68.4" transform="rotate(-90 72.582812 68.4)"><tspan font-style="italic">M</tspan></text>
+    </g>
+   </g>
+   <g>
+    <path d="M 91.08 119.52 
+L 91.08 17.28 
+" style="fill: none; stroke: #333333; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g>
+    <path d="M 193.32 119.52 
+L 193.32 17.28 
+" style="fill: none; stroke: #333333; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g>
+    <path d="M 91.08 119.52 
+L 193.32 119.52 
+" style="fill: none; stroke: #333333; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g>
+    <path d="M 91.08 17.28 
+L 193.32 17.28 
+" style="fill: none; stroke: #333333; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g>
+    <text style="font-weight: 700; font-size: 9.5px;  text-anchor: middle; fill: #333333" x="142.2" y="12.28" transform="rotate(-0 142.2 12.28)">Exact</text>
+   </g>
+  </g>
+  <g>
+   <g>
+    <path d="M 247.32 119.52 
+L 349.56 119.52 
+L 349.56 17.28 
+L 247.32 17.28 
+L 247.32 119.52 
+z
+" style="fill: none"/>
+   </g>
+   <image xlink:href="data:image/png;base64,
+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" transform="scale(1 -1) translate(0 -102.24)" x="247.392" y="-16.992" width="102.24" height="102.24"/>
+   <g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-haldane-energy-m61fefa6d44" x="253" y="119.52" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-haldane-energy-m61fefa6d44" x="298.44" y="119.52" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-haldane-energy-m61fefa6d44" x="343.88" y="119.52" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-haldane-energy-m94d8ccbc0d" x="247.32" y="107.723077" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-haldane-energy-m94d8ccbc0d" x="247.32" y="68.4" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-haldane-energy-m94d8ccbc0d" x="247.32" y="29.076923" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g>
+    <path d="M 247.32 119.52 
+L 247.32 17.28 
+" style="fill: none; stroke: #333333; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g>
+    <path d="M 349.56 119.52 
+L 349.56 17.28 
+" style="fill: none; stroke: #333333; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g>
+    <path d="M 247.32 119.52 
+L 349.56 119.52 
+" style="fill: none; stroke: #333333; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g>
+    <path d="M 247.32 17.28 
+L 349.56 17.28 
+" style="fill: none; stroke: #333333; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g>
+    <text style="font-weight: 700; font-size: 9.5px;  text-anchor: middle; fill: #333333" x="298.44" y="12.28" transform="rotate(-0 298.44 12.28)">VQE</text>
+   </g>
+  </g>
+  <g>
+   <g>
+    <path d="M 354.6 119.52 
+L 360.36 119.52 
+L 360.36 17.28 
+L 354.6 17.28 
+L 354.6 119.52 
+z
+" style="fill: none"/>
+   </g>
+   <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAABQAAAFjCAYAAAA92SvAAAABz0lEQVR4nO2c0W3FMAwDberSIbr/nH0dQvx4AXkDEJBCWnaQ+P48v59jRE6xdwgyetJKvpewkuUWRHfCSpZbkNFPWslq9LaQZxu5BakP1zA3bucwp9FbQqO3hjl50btpJcstSJ5t5BaET9oIYE7PekvIs43cgtSHa8jrIc+nr/uWMObnIqvaeYMg5EVvbm2zhDn3ZNlGbkGI8yFza5sltIdrQPXhEswtPC9Yvp7aZgvqCNjC5EWP2mYLozTbyC1IYPQmrmS5BaHR20IPPmvIyzJ5JcstCPcTVrLcgkSel09YyXILkmcbuQV54nqIumJvoTuHNZAXvWn0tpBnG7kFGXXTvoQ5aT3kqW220E37GvLGKH3NsoY828gtSN4IoOflNTR6a+D+nazoyS1Ing9Btc0Sel5eQ6MXsNrILYi6fG0hMHoznXpL6NRbQ324hrwRgOJes8gtyJBmG7kFyfMhIq1kuQXRtIdLuHE+RN6LT873lyy3IOZ7js/3lyy3IO3hGszXH57aJqOHT69fWMI1f50sq9qpbb4zesf8E7isaucNglzz18l6gW2e2mYJt9HbwjH/SC+r2nmDIHk9pNFbw3nSbgqVW5C83Rd5q43cgv8+aiedbOe7+QAAAABJRU5ErkJggg==" transform="scale(1 -1) translate(0 -102.24)" x="354.528" y="-16.992" width="5.76" height="102.24"/>
+   <g/>
+   <g>
+    <g>
+     <g>
+      <defs>
+       <path id="qbp-haldane-energy-mb0727209ac" d="M 0 0 
+L 2 0 
+" style="stroke: #333333; stroke-width: 0.6"/>
+      </defs>
+      <g>
+       <use xlink:href="#qbp-haldane-energy-mb0727209ac" x="360.36" y="114.510171" style="fill: #333333; stroke: #333333; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 7.5px;  text-anchor: start; fill: #333333" x="363.86" y="117.200211" transform="rotate(-0 363.86 117.200211)">−24</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-haldane-energy-mb0727209ac" x="360.36" y="72.608464" style="fill: #333333; stroke: #333333; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 7.5px;  text-anchor: start; fill: #333333" x="363.86" y="75.298503" transform="rotate(-0 363.86 75.298503)">−16</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-haldane-energy-mb0727209ac" x="360.36" y="30.706756" style="fill: #333333; stroke: #333333; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 7.5px;  text-anchor: start; fill: #333333" x="363.86" y="33.396795" transform="rotate(-0 363.86 33.396795)">−8</text>
+     </g>
+    </g>
+    <g>
+     <text style="font-size: 8.5px;  text-anchor: middle; fill: #333333" x="388.679297" y="68.4" transform="rotate(-90 388.679297 68.4)"><tspan font-style="italic">E</tspan></text>
+    </g>
+   </g>
+   <g/>
+   <g>
+    <path d="M 354.6 119.52 
+L 357.48 119.52 
+L 360.36 119.52 
+L 360.36 17.28 
+L 357.48 17.28 
+L 354.6 17.28 
+L 354.6 119.52 
+z
+" style="fill: none; stroke: #333333; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+  </g>
+  <g>
+   <g>
+    <path d="M 91.08 244.8 
+L 193.32 244.8 
+L 193.32 142.56 
+L 91.08 142.56 
+L 91.08 244.8 
+z
+" style="fill: none"/>
+   </g>
+   <image xlink:href="data:image/png;base64,
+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" transform="scale(1 -1) translate(0 -102.24)" x="91.008" y="-142.272" width="102.24" height="102.24"/>
+   <g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-haldane-energy-m61fefa6d44" x="96.76" y="244.8" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: middle; fill: #333333" x="96.76" y="257.03875" transform="rotate(-0 96.76 257.03875)">−π</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-haldane-energy-m61fefa6d44" x="142.2" y="244.8" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: middle; fill: #333333" x="142.2" y="257.03875" transform="rotate(-0 142.2 257.03875)">0</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-haldane-energy-m61fefa6d44" x="187.64" y="244.8" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: middle; fill: #333333" x="187.64" y="257.03875" transform="rotate(-0 187.64 257.03875)">π</text>
+     </g>
+    </g>
+    <g>
+     <text style="font-size: 9px;  text-anchor: middle; fill: #333333" x="142.2" y="266.162344" transform="rotate(-0 142.2 266.162344)"><tspan font-style="italic">φ</tspan></text>
+    </g>
+   </g>
+   <g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-haldane-energy-m94d8ccbc0d" x="91.08" y="233.003077" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: end; fill: #333333" x="84.58" y="235.872452" transform="rotate(-0 84.58 235.872452)">−5</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-haldane-energy-m94d8ccbc0d" x="91.08" y="193.68" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: end; fill: #333333" x="84.58" y="196.549375" transform="rotate(-0 84.58 196.549375)">0</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-haldane-energy-m94d8ccbc0d" x="91.08" y="154.356923" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: end; fill: #333333" x="84.58" y="157.226298" transform="rotate(-0 84.58 157.226298)">5</text>
+     </g>
+    </g>
+    <g>
+     <text style="font-size: 9px;  text-anchor: middle; fill: #333333" x="72.582812" y="193.68" transform="rotate(-90 72.582812 193.68)"><tspan font-style="italic">M</tspan></text>
+    </g>
+   </g>
+   <g>
+    <path d="M 91.08 244.8 
+L 91.08 142.56 
+" style="fill: none; stroke: #333333; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g>
+    <path d="M 193.32 244.8 
+L 193.32 142.56 
+" style="fill: none; stroke: #333333; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g>
+    <path d="M 91.08 244.8 
+L 193.32 244.8 
+" style="fill: none; stroke: #333333; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g>
+    <path d="M 91.08 142.56 
+L 193.32 142.56 
+" style="fill: none; stroke: #333333; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g>
+    <text style="font-weight: 700; font-size: 9.5px;  text-anchor: middle; fill: #333333" x="142.2" y="137.56" transform="rotate(-0 142.2 137.56)">VQE error</text>
+   </g>
+  </g>
+  <g>
+   <g>
+    <path d="M 198.36 244.8 
+L 204.12 244.8 
+L 204.12 142.56 
+L 198.36 142.56 
+L 198.36 244.8 
+z
+" style="fill: none"/>
+   </g>
+   <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAABQAAAFjCAYAAAA92SvAAAABq0lEQVR4nO2awXEdMQxDac7rv0afU4L/apUigIMT4BWAGXIBUtLs1/vn+46RdYr9G4LMe/JKfsNKXrcgebZZtyBz03xIoydDnm3WLcicJ6zkdQsy55NW8n1qGxEaPRny1ih502bdgjR6MuT1kLyS1y3IbQ9V6JuDDHlZZnpoVyHPNusWJM+H1DYy5N311i1IoxfwldctSMeXDHnRW7cgeRcf5kkred2CdHzJkNdDOrFlmNPxJULexYdGT4ZGT4b2UIa8f0XIm9jrFqTRkyFvjVLbyNAeyhAYvfvesJLXLcjtc58K90k7fVHbyJBnm3ULUh/KcE/aGqW2kaHjS4Y8H3JPt54I0x6q8Madvji1jQon7rC0bkHaQxlO3NsXb1zJ6xak0ZMhb41S28jQHsqQtwKobWTIm9jrFsR875nMHl6r4FrVpiX/0ovPTJht1i3I0+j9/1953YJ068lwJnDrTVjJ6xbkjZvY6xbkiYveugXJyzJ595R1C/JpD1UIjN5PbaPC502zzboFyRtf5JW8bkF+4ib2ugXp6UuGvCzTrSdDT18yBEbvdOuNyF8DlOr3GEBb/wAAAABJRU5ErkJggg==" transform="scale(1 -1) translate(0 -102.24)" x="198.432" y="-142.272" width="5.76" height="102.24"/>
+   <g/>
+   <g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-haldane-energy-mb0727209ac" x="204.12" y="244.8" style="fill: #333333; stroke: #333333; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 7.5px;  text-anchor: start; fill: #333333" x="207.62" y="247.490039" transform="rotate(-0 207.62 247.490039)">0.0</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-haldane-energy-mb0727209ac" x="204.12" y="209.67841" style="fill: #333333; stroke: #333333; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 7.5px;  text-anchor: start; fill: #333333" x="207.62" y="212.368449" transform="rotate(-0 207.62 212.368449)">0.5</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-haldane-energy-mb0727209ac" x="204.12" y="174.55682" style="fill: #333333; stroke: #333333; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 7.5px;  text-anchor: start; fill: #333333" x="207.62" y="177.246859" transform="rotate(-0 207.62 177.246859)">1.0</text>
+     </g>
+    </g>
+    <g>
+     <text style="font-size: 8.5px;  text-anchor: middle; fill: #333333" x="230.142422" y="193.68" transform="rotate(-90 230.142422 193.68)">abs. error</text>
+    </g>
+   </g>
+   <g/>
+   <g>
+    <path d="M 198.36 244.8 
+L 201.24 244.8 
+L 204.12 244.8 
+L 204.12 142.56 
+L 201.24 142.56 
+L 198.36 142.56 
+L 198.36 244.8 
+z
+" style="fill: none; stroke: #333333; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+  </g>
+  <g>
+   <g>
+    <path d="M 247.32 244.8 
+L 349.56 244.8 
+L 349.56 142.56 
+L 247.32 142.56 
+L 247.32 244.8 
+z
+" style="fill: none"/>
+   </g>
+   <image xlink:href="data:image/png;base64,
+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" transform="scale(1 -1) translate(0 -102.24)" x="247.392" y="-142.272" width="102.24" height="102.24"/>
+   <g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-haldane-energy-m61fefa6d44" x="253" y="244.8" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: middle; fill: #333333" x="253" y="257.03875" transform="rotate(-0 253 257.03875)">−π</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-haldane-energy-m61fefa6d44" x="298.44" y="244.8" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: middle; fill: #333333" x="298.44" y="257.03875" transform="rotate(-0 298.44 257.03875)">0</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-haldane-energy-m61fefa6d44" x="343.88" y="244.8" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: middle; fill: #333333" x="343.88" y="257.03875" transform="rotate(-0 343.88 257.03875)">π</text>
+     </g>
+    </g>
+    <g>
+     <text style="font-size: 9px;  text-anchor: middle; fill: #333333" x="298.44" y="266.162344" transform="rotate(-0 298.44 266.162344)"><tspan font-style="italic">φ</tspan></text>
+    </g>
+   </g>
+   <g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-haldane-energy-m94d8ccbc0d" x="247.32" y="233.003077" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-haldane-energy-m94d8ccbc0d" x="247.32" y="193.68" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-haldane-energy-m94d8ccbc0d" x="247.32" y="154.356923" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g>
+    <path d="M 247.32 244.8 
+L 247.32 142.56 
+" style="fill: none; stroke: #333333; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g>
+    <path d="M 349.56 244.8 
+L 349.56 142.56 
+" style="fill: none; stroke: #333333; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g>
+    <path d="M 247.32 244.8 
+L 349.56 244.8 
+" style="fill: none; stroke: #333333; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g>
+    <path d="M 247.32 142.56 
+L 349.56 142.56 
+" style="fill: none; stroke: #333333; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g>
+    <text style="font-weight: 700; font-size: 9.5px;  text-anchor: middle; fill: #333333" x="298.44" y="137.56" transform="rotate(-0 298.44 137.56)">DMRG error</text>
+   </g>
+  </g>
+  <g>
+   <g>
+    <path d="M 354.6 244.8 
+L 360.36 244.8 
+L 360.36 142.56 
+L 354.6 142.56 
+L 354.6 244.8 
+z
+" style="fill: none"/>
+   </g>
+   <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAABQAAAFjCAYAAAA92SvAAAABq0lEQVR4nO2awXEdMQxDac7rv0afU4L/apUigIMT4BWAGXIBUtLs1/vn+46RdYr9G4LMe/JKfsNKXrcgebZZtyBz03xIoydDnm3WLcicJ6zkdQsy55NW8n1qGxEaPRny1ih502bdgjR6MuT1kLyS1y3IbQ9V6JuDDHlZZnpoVyHPNusWJM+H1DYy5N311i1IoxfwldctSMeXDHnRW7cgeRcf5kkred2CdHzJkNdDOrFlmNPxJULexYdGT4ZGT4b2UIa8f0XIm9jrFqTRkyFvjVLbyNAeyhAYvfvesJLXLcjtc58K90k7fVHbyJBnm3ULUh/KcE/aGqW2kaHjS4Y8H3JPt54I0x6q8Madvji1jQon7rC0bkHaQxlO3NsXb1zJ6xak0ZMhb41S28jQHsqQtwKobWTIm9jrFsR875nMHl6r4FrVpiX/0ovPTJht1i3I0+j9/1953YJ068lwJnDrTVjJ6xbkjZvY6xbkiYveugXJyzJ595R1C/JpD1UIjN5PbaPC502zzboFyRtf5JW8bkF+4ib2ugXp6UuGvCzTrSdDT18yBEbvdOuNyF8DlOr3GEBb/wAAAABJRU5ErkJggg==" transform="scale(1 -1) translate(0 -102.24)" x="354.528" y="-142.272" width="5.76" height="102.24"/>
+   <g/>
+   <g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-haldane-energy-mb0727209ac" x="360.36" y="244.8" style="fill: #333333; stroke: #333333; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 7.5px;  text-anchor: start; fill: #333333" x="363.86" y="247.490039" transform="rotate(-0 363.86 247.490039)">0.00</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-haldane-energy-mb0727209ac" x="360.36" y="206.998124" style="fill: #333333; stroke: #333333; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 7.5px;  text-anchor: start; fill: #333333" x="363.86" y="209.688163" transform="rotate(-0 363.86 209.688163)">0.06</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-haldane-energy-mb0727209ac" x="360.36" y="169.196248" style="fill: #333333; stroke: #333333; stroke-width: 0.6"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 7.5px;  text-anchor: start; fill: #333333" x="363.86" y="171.886287" transform="rotate(-0 363.86 171.886287)">0.12</text>
+     </g>
+    </g>
+    <g>
+     <text style="font-size: 8.5px;  text-anchor: middle; fill: #333333" x="390.553125" y="193.68" transform="rotate(-90 390.553125 193.68)">abs. error</text>
+    </g>
+   </g>
+   <g/>
+   <g>
+    <path d="M 354.6 244.8 
+L 357.48 244.8 
+L 360.36 244.8 
+L 360.36 142.56 
+L 357.48 142.56 
+L 354.6 142.56 
+L 354.6 244.8 
+z
+" style="fill: none; stroke: #333333; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+  </g>
+ </g>
+</svg>

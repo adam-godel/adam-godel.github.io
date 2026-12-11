@@ -1,0 +1,466 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 460.8 183.6" class="qbp-hardware" role="img" aria-label="Two plots of VQE runs on the IQM Garnet quantum computer, each run once with error mitigation and once without, against the exact answer. Left: Hubbard model ground-state energy over filling; the mitigated points sit much closer to the exact curve. Right: the minimum number of violated 3-SAT clauses over the clause-to-variable ratio, which steps from 0 to 1 between ratios 3 and 4; both runs follow the step, the mitigated one more closely.">
+ <defs>
+  <style type="text/css">.qbp-hardware *{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g>
+  <g>
+   <path d="M 0 183.6 
+L 460.8 183.6 
+L 460.8 0 
+L 0 0 
+L 0 183.6 
+z
+" style="fill: none"/>
+  </g>
+  <g>
+   <g>
+    <path d="M 34.56 152.388 
+L 214.272 152.388 
+L 214.272 34.884 
+L 34.56 34.884 
+L 34.56 152.388 
+z
+" style="fill: none"/>
+   </g>
+   <g>
+    <g>
+     <g>
+      <defs>
+       <path id="qbp-hardware-m61fefa6d44" d="M 0 0 
+L 0 3 
+" style="stroke: #333333; stroke-width: 0.7"/>
+      </defs>
+      <g>
+       <use xlink:href="#qbp-hardware-m61fefa6d44" x="44.187429" y="152.388" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: middle; fill: #333333" x="44.187429" y="164.62675" transform="rotate(-0 44.187429 164.62675)">0</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hardware-m61fefa6d44" x="64.244571" y="152.388" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: middle; fill: #333333" x="64.244571" y="164.62675" transform="rotate(-0 64.244571 164.62675)">1</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hardware-m61fefa6d44" x="84.301714" y="152.388" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: middle; fill: #333333" x="84.301714" y="164.62675" transform="rotate(-0 84.301714 164.62675)">2</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hardware-m61fefa6d44" x="104.358857" y="152.388" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: middle; fill: #333333" x="104.358857" y="164.62675" transform="rotate(-0 104.358857 164.62675)">3</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hardware-m61fefa6d44" x="124.416" y="152.388" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: middle; fill: #333333" x="124.416" y="164.62675" transform="rotate(-0 124.416 164.62675)">4</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hardware-m61fefa6d44" x="144.473143" y="152.388" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: middle; fill: #333333" x="144.473143" y="164.62675" transform="rotate(-0 144.473143 164.62675)">5</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hardware-m61fefa6d44" x="164.530286" y="152.388" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: middle; fill: #333333" x="164.530286" y="164.62675" transform="rotate(-0 164.530286 164.62675)">6</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hardware-m61fefa6d44" x="184.587429" y="152.388" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: middle; fill: #333333" x="184.587429" y="164.62675" transform="rotate(-0 184.587429 164.62675)">7</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hardware-m61fefa6d44" x="204.644571" y="152.388" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: middle; fill: #333333" x="204.644571" y="164.62675" transform="rotate(-0 204.644571 164.62675)">8</text>
+     </g>
+    </g>
+    <g>
+     <text style="font-size: 9px;  text-anchor: middle; fill: #333333" x="124.416" y="174.750344" transform="rotate(-0 124.416 174.750344)"><tspan font-style="italic">N</tspan><tspan dy="0.3em" font-size="0.75em">occ</tspan></text>
+    </g>
+   </g>
+   <g>
+    <g>
+     <g>
+      <path d="M 34.56 142.535741 
+L 214.272 142.535741 
+" clip-path="url(#qbp-hardware-pa23497cc46)" style="fill: none; stroke: #000000; stroke-opacity: 0.12; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g>
+      <defs>
+       <path id="qbp-hardware-m94d8ccbc0d" d="M 0 0 
+L -3 0 
+" style="stroke: #333333; stroke-width: 0.7"/>
+      </defs>
+      <g>
+       <use xlink:href="#qbp-hardware-m94d8ccbc0d" x="34.56" y="142.535741" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: end; fill: #333333" x="28.06" y="145.405116" transform="rotate(-0 28.06 145.405116)">−5</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <path d="M 34.56 112.486556 
+L 214.272 112.486556 
+" clip-path="url(#qbp-hardware-pa23497cc46)" style="fill: none; stroke: #000000; stroke-opacity: 0.12; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hardware-m94d8ccbc0d" x="34.56" y="112.486556" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: end; fill: #333333" x="28.06" y="115.355931" transform="rotate(-0 28.06 115.355931)">0</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <path d="M 34.56 82.43737 
+L 214.272 82.43737 
+" clip-path="url(#qbp-hardware-pa23497cc46)" style="fill: none; stroke: #000000; stroke-opacity: 0.12; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hardware-m94d8ccbc0d" x="34.56" y="82.43737" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: end; fill: #333333" x="28.06" y="85.306745" transform="rotate(-0 28.06 85.306745)">5</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <path d="M 34.56 52.388185 
+L 214.272 52.388185 
+" clip-path="url(#qbp-hardware-pa23497cc46)" style="fill: none; stroke: #000000; stroke-opacity: 0.12; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hardware-m94d8ccbc0d" x="34.56" y="52.388185" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: end; fill: #333333" x="28.06" y="55.25756" transform="rotate(-0 28.06 55.25756)">10</text>
+     </g>
+    </g>
+    <g>
+     <text style="font-size: 9px;  text-anchor: middle; fill: #333333" x="15.062813" y="93.636" transform="rotate(-90 15.062813 93.636)"><tspan font-style="italic">E</tspan></text>
+    </g>
+   </g>
+   <g>
+    <path d="M 34.56 152.388 
+L 34.56 34.884 
+" style="fill: none; stroke: #333333; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g>
+    <path d="M 34.56 152.388 
+L 214.272 152.388 
+" style="fill: none; stroke: #333333; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g>
+    <path d="M 44.187429 112.486556 
+L 64.244571 130.516067 
+L 84.301714 145.286294 
+L 104.358857 147.046909 
+L 124.416 146.030823 
+L 144.473143 129.017398 
+L 164.530286 109.227271 
+L 184.587429 76.427533 
+L 204.644571 40.36851 
+" clip-path="url(#qbp-hardware-pa23497cc46)" style="fill: none; stroke: #3d0f71; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g>
+    <text style="font-weight: 700; font-size: 9.5px;  text-anchor: middle; fill: #333333" x="124.416" y="29.884" transform="rotate(-0 124.416 29.884)">Hubbard model</text>
+   </g>
+   <g>
+    <defs>
+     <path id="qbp-hardware-m30093b9b3e" d="M 0 3.1 
+C 0.82213 3.1 1.610698 2.773364 2.192031 2.192031 
+C 2.773364 1.610698 3.1 0.82213 3.1 0 
+C 3.1 -0.82213 2.773364 -1.610698 2.192031 -2.192031 
+C 1.610698 -2.773364 0.82213 -3.1 0 -3.1 
+C -0.82213 -3.1 -1.610698 -2.773364 -2.192031 -2.192031 
+C -2.773364 -1.610698 -3.1 -0.82213 -3.1 0 
+C -3.1 0.82213 -2.773364 1.610698 -2.192031 2.192031 
+C -1.610698 2.773364 -0.82213 3.1 0 3.1 
+z
+" style="stroke: #4a4a4a; stroke-width: 0.6"/>
+    </defs>
+    <g clip-path="url(#qbp-hardware-pa23497cc46)">
+     <use xlink:href="#qbp-hardware-m30093b9b3e" x="44.187429" y="112.717647" style="fill: #fb835f; stroke: #4a4a4a; stroke-width: 0.6"/>
+     <use xlink:href="#qbp-hardware-m30093b9b3e" x="64.244571" y="116.717358" style="fill: #fb835f; stroke: #4a4a4a; stroke-width: 0.6"/>
+     <use xlink:href="#qbp-hardware-m30093b9b3e" x="84.301714" y="130.254897" style="fill: #fb835f; stroke: #4a4a4a; stroke-width: 0.6"/>
+     <use xlink:href="#qbp-hardware-m30093b9b3e" x="104.358857" y="127.67548" style="fill: #fb835f; stroke: #4a4a4a; stroke-width: 0.6"/>
+     <use xlink:href="#qbp-hardware-m30093b9b3e" x="124.416" y="125.942663" style="fill: #fb835f; stroke: #4a4a4a; stroke-width: 0.6"/>
+     <use xlink:href="#qbp-hardware-m30093b9b3e" x="144.473143" y="106.31092" style="fill: #fb835f; stroke: #4a4a4a; stroke-width: 0.6"/>
+     <use xlink:href="#qbp-hardware-m30093b9b3e" x="164.530286" y="101.95907" style="fill: #fb835f; stroke: #4a4a4a; stroke-width: 0.6"/>
+     <use xlink:href="#qbp-hardware-m30093b9b3e" x="184.587429" y="84.49078" style="fill: #fb835f; stroke: #4a4a4a; stroke-width: 0.6"/>
+     <use xlink:href="#qbp-hardware-m30093b9b3e" x="204.644571" y="46.509666" style="fill: #fb835f; stroke: #4a4a4a; stroke-width: 0.6"/>
+    </g>
+   </g>
+   <g>
+    <defs>
+     <path id="qbp-hardware-m7ffa092a4d" d="M 0 3.1 
+C 0.82213 3.1 1.610698 2.773364 2.192031 2.192031 
+C 2.773364 1.610698 3.1 0.82213 3.1 0 
+C 3.1 -0.82213 2.773364 -1.610698 2.192031 -2.192031 
+C 1.610698 -2.773364 0.82213 -3.1 0 -3.1 
+C -0.82213 -3.1 -1.610698 -2.773364 -2.192031 -2.192031 
+C -2.773364 -1.610698 -3.1 -0.82213 -3.1 0 
+C -3.1 0.82213 -2.773364 1.610698 -2.192031 2.192031 
+C -1.610698 2.773364 -0.82213 3.1 0 3.1 
+z
+" style="stroke: #4a4a4a; stroke-width: 0.6"/>
+    </defs>
+    <g clip-path="url(#qbp-hardware-pa23497cc46)">
+     <use xlink:href="#qbp-hardware-m7ffa092a4d" x="44.187429" y="111.81414" style="fill: #bc3978; stroke: #4a4a4a; stroke-width: 0.6"/>
+     <use xlink:href="#qbp-hardware-m7ffa092a4d" x="64.244571" y="128.361695" style="fill: #bc3978; stroke: #4a4a4a; stroke-width: 0.6"/>
+     <use xlink:href="#qbp-hardware-m7ffa092a4d" x="84.301714" y="141.010953" style="fill: #bc3978; stroke: #4a4a4a; stroke-width: 0.6"/>
+     <use xlink:href="#qbp-hardware-m7ffa092a4d" x="104.358857" y="142.728182" style="fill: #bc3978; stroke: #4a4a4a; stroke-width: 0.6"/>
+     <use xlink:href="#qbp-hardware-m7ffa092a4d" x="124.416" y="138.280929" style="fill: #bc3978; stroke: #4a4a4a; stroke-width: 0.6"/>
+     <use xlink:href="#qbp-hardware-m7ffa092a4d" x="144.473143" y="117.528337" style="fill: #bc3978; stroke: #4a4a4a; stroke-width: 0.6"/>
+     <use xlink:href="#qbp-hardware-m7ffa092a4d" x="164.530286" y="102.822701" style="fill: #bc3978; stroke: #4a4a4a; stroke-width: 0.6"/>
+     <use xlink:href="#qbp-hardware-m7ffa092a4d" x="184.587429" y="82.19192" style="fill: #bc3978; stroke: #4a4a4a; stroke-width: 0.6"/>
+     <use xlink:href="#qbp-hardware-m7ffa092a4d" x="204.644571" y="40.225091" style="fill: #bc3978; stroke: #4a4a4a; stroke-width: 0.6"/>
+    </g>
+   </g>
+  </g>
+  <g>
+   <g>
+    <path d="M 269.568 152.388 
+L 449.28 152.388 
+L 449.28 34.884 
+L 269.568 34.884 
+L 269.568 152.388 
+z
+" style="fill: none"/>
+   </g>
+   <g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hardware-m61fefa6d44" x="279.195429" y="152.388" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: middle; fill: #333333" x="279.195429" y="164.62675" transform="rotate(-0 279.195429 164.62675)">2</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hardware-m61fefa6d44" x="332.681143" y="152.388" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: middle; fill: #333333" x="332.681143" y="164.62675" transform="rotate(-0 332.681143 164.62675)">3</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hardware-m61fefa6d44" x="386.166857" y="152.388" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: middle; fill: #333333" x="386.166857" y="164.62675" transform="rotate(-0 386.166857 164.62675)">4</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hardware-m61fefa6d44" x="439.652571" y="152.388" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: middle; fill: #333333" x="439.652571" y="164.62675" transform="rotate(-0 439.652571 164.62675)">5</text>
+     </g>
+    </g>
+    <g>
+     <text style="font-size: 9px;  text-anchor: middle; fill: #333333" x="359.424" y="174.750344" transform="rotate(-0 359.424 174.750344)"><tspan font-style="italic">α</tspan></text>
+    </g>
+   </g>
+   <g>
+    <g>
+     <g>
+      <path d="M 269.568 147.046909 
+L 449.28 147.046909 
+" clip-path="url(#qbp-hardware-p3d25714c99)" style="fill: none; stroke: #000000; stroke-opacity: 0.12; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hardware-m94d8ccbc0d" x="269.568" y="147.046909" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: end; fill: #333333" x="263.068" y="149.916284" transform="rotate(-0 263.068 149.916284)">0.0</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <path d="M 269.568 110.730328 
+L 449.28 110.730328 
+" clip-path="url(#qbp-hardware-p3d25714c99)" style="fill: none; stroke: #000000; stroke-opacity: 0.12; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hardware-m94d8ccbc0d" x="269.568" y="110.730328" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: end; fill: #333333" x="263.068" y="113.599703" transform="rotate(-0 263.068 113.599703)">0.5</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <path d="M 269.568 74.413747 
+L 449.28 74.413747 
+" clip-path="url(#qbp-hardware-p3d25714c99)" style="fill: none; stroke: #000000; stroke-opacity: 0.12; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hardware-m94d8ccbc0d" x="269.568" y="74.413747" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: end; fill: #333333" x="263.068" y="77.283122" transform="rotate(-0 263.068 77.283122)">1.0</text>
+     </g>
+    </g>
+    <g>
+     <g>
+      <path d="M 269.568 38.097166 
+L 449.28 38.097166 
+" clip-path="url(#qbp-hardware-p3d25714c99)" style="fill: none; stroke: #000000; stroke-opacity: 0.12; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g>
+      <g>
+       <use xlink:href="#qbp-hardware-m94d8ccbc0d" x="269.568" y="38.097166" style="fill: #333333; stroke: #333333; stroke-width: 0.7"/>
+      </g>
+     </g>
+     <g>
+      <text style="font-size: 8px;  text-anchor: end; fill: #333333" x="263.068" y="40.966541" transform="rotate(-0 263.068 40.966541)">1.5</text>
+     </g>
+    </g>
+    <g>
+     <text style="font-size: 9px;  text-anchor: middle; fill: #333333" x="248.072062" y="93.636" transform="rotate(-90 248.072062 93.636)"><tspan font-style="italic">n</tspan><tspan dy="0.3em" font-size="0.75em">viol</tspan></text>
+    </g>
+   </g>
+   <g>
+    <path d="M 269.568 152.388 
+L 269.568 34.884 
+" style="fill: none; stroke: #333333; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g>
+    <path d="M 269.568 152.388 
+L 449.28 152.388 
+" style="fill: none; stroke: #333333; stroke-width: 0.7; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g>
+    <path d="M 279.195429 147.046909 
+L 332.681143 147.046909 
+L 386.166857 74.413747 
+L 439.652571 74.413747 
+" clip-path="url(#qbp-hardware-p3d25714c99)" style="fill: none; stroke: #3d0f71; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g>
+    <text style="font-weight: 700; font-size: 9.5px;  text-anchor: middle; fill: #333333" x="359.424" y="29.884" transform="rotate(-0 359.424 29.884)">3-SAT</text>
+   </g>
+   <g>
+    <g clip-path="url(#qbp-hardware-p3d25714c99)">
+     <use xlink:href="#qbp-hardware-m30093b9b3e" x="279.195429" y="118.248995" style="fill: #fb835f; stroke: #4a4a4a; stroke-width: 0.6"/>
+     <use xlink:href="#qbp-hardware-m30093b9b3e" x="332.681143" y="126.228713" style="fill: #fb835f; stroke: #4a4a4a; stroke-width: 0.6"/>
+     <use xlink:href="#qbp-hardware-m30093b9b3e" x="386.166857" y="40.225091" style="fill: #fb835f; stroke: #4a4a4a; stroke-width: 0.6"/>
+     <use xlink:href="#qbp-hardware-m30093b9b3e" x="439.652571" y="44.339079" style="fill: #fb835f; stroke: #4a4a4a; stroke-width: 0.6"/>
+    </g>
+   </g>
+   <g>
+    <g clip-path="url(#qbp-hardware-p3d25714c99)">
+     <use xlink:href="#qbp-hardware-m7ffa092a4d" x="279.195429" y="135.095729" style="fill: #bc3978; stroke: #4a4a4a; stroke-width: 0.6"/>
+     <use xlink:href="#qbp-hardware-m7ffa092a4d" x="332.681143" y="133.495381" style="fill: #bc3978; stroke: #4a4a4a; stroke-width: 0.6"/>
+     <use xlink:href="#qbp-hardware-m7ffa092a4d" x="386.166857" y="72.234957" style="fill: #bc3978; stroke: #4a4a4a; stroke-width: 0.6"/>
+     <use xlink:href="#qbp-hardware-m7ffa092a4d" x="439.652571" y="74.912137" style="fill: #bc3978; stroke: #4a4a4a; stroke-width: 0.6"/>
+    </g>
+   </g>
+  </g>
+  <g>
+   <g>
+    <path d="M 116.100898 10.792344 
+L 124.600898 10.792344 
+L 133.100898 10.792344 
+" style="fill: none; stroke: #3d0f71; stroke-width: 1.6; stroke-linecap: square"/>
+   </g>
+   <g>
+    <text style="font-size: 8.5px;  text-anchor: start; fill: #333333" x="139.900898" y="13.767344" transform="rotate(-0 139.900898 13.767344)">Exact</text>
+   </g>
+   <g>
+    <g>
+     <use xlink:href="#qbp-hardware-m30093b9b3e" x="184.958867" y="10.792344" style="fill: #fb835f; stroke: #4a4a4a; stroke-width: 0.6"/>
+    </g>
+   </g>
+   <g>
+    <text style="font-size: 8.5px;  text-anchor: start; fill: #333333" x="200.258867" y="13.767344" transform="rotate(-0 200.258867 13.767344)">No mitigation</text>
+   </g>
+   <g>
+    <g>
+     <use xlink:href="#qbp-hardware-m7ffa092a4d" x="273.66168" y="10.792344" style="fill: #bc3978; stroke: #4a4a4a; stroke-width: 0.6"/>
+    </g>
+   </g>
+   <g>
+    <text style="font-size: 8.5px;  text-anchor: start; fill: #333333" x="288.96168" y="13.767344" transform="rotate(-0 288.96168 13.767344)">With mitigation</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="qbp-hardware-pa23497cc46">
+   <rect x="34.56" y="34.884" width="179.712" height="117.504"/>
+  </clipPath>
+  <clipPath id="qbp-hardware-p3d25714c99">
+   <rect x="269.568" y="34.884" width="179.712" height="117.504"/>
+  </clipPath>
+ </defs>
+</svg>

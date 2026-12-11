@@ -1,5 +1,5 @@
 ---
-title: "Medusa Accepted to USENIX Security 2027!"
+title: "Medusa accepted to USENIX Security 2027!"
 date: 2026-12-04
 ---
 

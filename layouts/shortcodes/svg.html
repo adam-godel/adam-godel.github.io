@@ -5,6 +5,10 @@
 
     {{< svg src="diagram.svg" caption="Optional caption, *markdown* ok" >}}
 
+  The caption is rendered with the page's own render hooks, so $math$ in it
+  is typeset like math in the text. Give a caption with backslashes as a raw
+  string, caption=`...`, so they reach the TeX unchanged.
+
   maxWidth caps the drawn width (any CSS length; default 26rem, see
   .svg-figure in assets/css/custom.css): maxWidth="100%" fills the column.
 */ -}}
@@ -13,7 +17,7 @@
 <figure class="svg-figure"{{ with $.Get "maxWidth" }} style="--svg-max-width: {{ . | safeCSS }}"{{ end }}>
   {{ .Content | safeHTML }}
   {{- with $.Get "caption" }}
-  <figcaption>{{ . | markdownify }}</figcaption>
+  <figcaption>{{ $.Page.RenderString . }}</figcaption>
   {{- end }}
 </figure>
 {{- else }}

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 306" role="img" aria-label="The five-stage QBP pipeline, laid out as a U. A model, built in or written in YAML, goes to a mapper (Jordan–Wigner, Bravyi–Kitaev, or Parity), then to simulation (analytic, VQE, IQPE, or DMRG, with error mitigation), then to a result logged as JSON, then to a plot in 2D, 3D, or as a heatmap. Qubit-mapped Hamiltonians from HamLib or elsewhere skip the model and mapper and enter directly at the simulation stage, so simulation, result, and plot are shared by both paths.">
+  <style>
+    .qp-stage { fill: #EBE5F1; stroke: #3D0F71; stroke-width: 1.5; }
+    .qp-both { fill: #F5E9EF; stroke: #3D0F71; stroke-width: 1.5; }
+    .qp-ring { fill: none; stroke: #F1605D; stroke-width: 1.5; }
+    .qp-inject { fill: #FDECEB; stroke: #F1605D; stroke-width: 1.5; }
+    .qp-name { font-size: 13px; font-weight: 700; fill: rgb(var(--color-neutral-800, 51, 51, 51)); }
+    .qp-sub { font-size: 11px; fill: var(--text-muted, #777); }
+    .qp-flow { fill: none; stroke: #3D0F71; stroke-width: 1.5; }
+    .qp-flow-head { fill: #3D0F71; }
+    .qp-in { fill: none; stroke: #F1605D; stroke-width: 1.8; }
+    .qp-in-head { fill: #F1605D; }
+    .qp-shared { fill: none; stroke: rgb(var(--color-neutral-800, 51, 51, 51)); stroke-width: 1.5; }
+    .qp-shared-head { fill: rgb(var(--color-neutral-800, 51, 51, 51)); }
+  </style>
+  <g font-family="inherit" text-anchor="middle">
+    <!-- Built-in path only (purple): Model -> Mapper -> Simulation -->
+    <rect class="qp-stage" x="2" y="4" width="176" height="64" rx="8" />
+    <text class="qp-name" x="90" y="33">Model</text>
+    <text class="qp-sub" x="90" y="50">Built-in or custom YAML</text>
+
+    <rect class="qp-stage" x="279" y="4" width="176" height="64" rx="8" />
+    <text class="qp-name" x="367" y="27">Mapper</text>
+    <text class="qp-sub" x="367" y="44">Jordan–Wigner,</text>
+    <text class="qp-sub" x="367" y="58">Bravyi–Kitaev, Parity</text>
+
+    <path class="qp-flow" d="M178 36H270" />
+    <path class="qp-flow-head" d="M279 36L270 31.5V40.5Z" />
+    <path class="qp-flow" d="M414 68L483.8 115.9" />
+    <path class="qp-flow-head" d="M491.2 121L481.2 119.6L486.3 112.2Z" />
+
+    <!-- Injection (coral): qubit-mapped Hamiltonians enter at Simulation -->
+    <rect class="qp-inject" x="43" y="121" width="225" height="64" rx="8" />
+    <text class="qp-name" x="155.5" y="150">Qubit-mapped Hamiltonians</text>
+    <text class="qp-sub" x="155.5" y="167">HamLib or your own</text>
+    <path class="qp-in" d="M268 153H440" />
+    <path class="qp-in-head" d="M450 153L440 148V158Z" />
+
+    <!-- Shared by both paths (purple border, coral ring): Simulation -> Result -> Plot -->
+    <rect class="qp-both" x="450" y="121" width="176" height="64" rx="8" />
+    <rect class="qp-ring" x="453" y="124" width="170" height="58" rx="6" />
+    <text class="qp-name" x="538" y="141">Simulation</text>
+    <text class="qp-sub" x="538" y="158">Analytic, VQE, IQPE, DMRG</text>
+    <text class="qp-sub" x="538" y="172">+ Error mitigation</text>
+
+    <rect class="qp-both" x="279" y="238" width="176" height="64" rx="8" />
+    <rect class="qp-ring" x="282" y="241" width="170" height="58" rx="6" />
+    <text class="qp-name" x="367" y="267">Result</text>
+    <text class="qp-sub" x="367" y="284">JSON logs</text>
+
+    <rect class="qp-both" x="2" y="238" width="176" height="64" rx="8" />
+    <rect class="qp-ring" x="5" y="241" width="170" height="58" rx="6" />
+    <text class="qp-name" x="90" y="267">Plot</text>
+    <text class="qp-sub" x="90" y="284">2D, 3D, heatmaps</text>
+
+    <path class="qp-shared" d="M491.2 185L421.2 232.9" />
+    <path class="qp-shared-head" d="M413.8 238L418.7 229.2L423.7 236.6Z" />
+    <path class="qp-shared" d="M279 270H187" />
+    <path class="qp-shared-head" d="M178 270L187 265.5V274.5Z" />
+  </g>
+</svg>
