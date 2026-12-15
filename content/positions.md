@@ -15,7 +15,7 @@ I am a researcher at the BU Complex Analytics & Scalable Processing (CASP) Syste
 {{< box
     title="Quantum Solutions Launchpad Team Lead, WISER"
     meta="April 2025 - Present" >}}
-I have led a team of three other fellows and four mentors, Vardaan Sahgal (WISER), Sarah Chehade (WISER), Brian McDermott (NNL), and Joan Arrow (NNL). This fellowship involved working on a research project in the field of benchmarking quantum simulation, and I wrote a paper and produced an open-source library to be released with our work.
+I have led a team of four other fellows and four mentors, Vardaan Sahgal (WISER), Sarah Chehade (WISER), Brian McDermott (NNL), and Joan Arrow (NNL). This fellowship involved working on a research project in the field of benchmarking quantum simulation, and I wrote a paper and produced an open-source library to be released with our work.
 {{< /box >}}
 
 {{< box
