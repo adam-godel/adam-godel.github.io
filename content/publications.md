@@ -9,10 +9,10 @@ hideTitle: true
 {{< box
     badge="Preprint | [NUG 2026](https://youtu.be/6OHKnMScEso?t=5764) | [MQSF 2026](https://youtu.be/NafCFuJITqw?t=6332) | [QI 2026](https://www.qi2026.jp)"
     title="QuantumBenchPhase: A quantum simulation and benchmarking library for generating phase diagrams"
-    subtitle="**Adam Godel**, Adrian Acosta, Maggie Bao, Connor Howe, Sarah Chehade, Vardaan Sahgal, Joan Étude Arrow, and Brian J. McDermott"
+    subtitle="**Adam Godel**, Adrian Acosta, Maggie Bao, Connor Howe, Shannen Espinosa, Sarah Chehade, Vardaan Sahgal, Joan Étude Arrow, and Brian J. McDermott"
     meta="arXiv:2612.15933"
     bibtex=`@misc{godel2026quantumbenchphase,
-    author = {Godel, Adam and Acosta, Adrian and Bao, Maggie and Howe, Connor and Chehade, Sarah and Sahgal, Vardaan and Arrow, Joan Étude and McDermott, Brian J.},
+    author = {Godel, Adam and Acosta, Adrian and Bao, Maggie and Howe, Connor and Espinosa, Shannen and Chehade, Sarah and Sahgal, Vardaan and Arrow, Joan Étude and McDermott, Brian J.},
     title = {QuantumBenchPhase: A quantum simulation and benchmarking library for generating phase diagrams},
     year = {2026},
     eprint = {2612.15933},
