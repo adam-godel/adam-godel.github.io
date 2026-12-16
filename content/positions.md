@@ -47,13 +47,13 @@ I was a grader in the BU departments of mathematics and computer science, evalua
 {{< box
     title="Teaching Assistant, CS112: Introduction to Computer Science 2"
     meta="September 2025 - December 2025" >}}
-I served as a teaching assistant for the second semester introductory computer science course at BU, which is taught in Java and focuses on data structures. I took the course in Fall 2023 and received an A. I led two lab sections, graded exams, participated in weekly meetings with the professor, and held office hours to assist students with completing assignments and understanding key concepts of the course.
+I served as a teaching assistant for the second semester introductory computer science course at BU, which is taught in Java and focuses on data structures. I took the course in Fall 2023. I led two lab sections, graded exams, participated in weekly meetings with the professor, and held office hours to assist students with completing assignments and understanding key concepts of the course.
 {{< /box >}}
 
 {{< box
     title="Course Assistant, CS112: Introduction to Computer Science 2"
     meta="September 2024 - May 2025" >}}
-I served as a course assistant for the second semester introductory computer science course at BU, which is taught in Java and focuses on data structures. I took the course in Fall 2023 and received an A. I helped lead a lab section and held office hours to assist students with completing assignments and understanding key concepts of the course.
+I served as a course assistant for the second semester introductory computer science course at BU, which is taught in Java and focuses on data structures. I took the course in Fall 2023. I helped lead a lab section and held office hours to assist students with completing assignments and understanding key concepts of the course.
 {{< /box >}}
 
 {{< box
