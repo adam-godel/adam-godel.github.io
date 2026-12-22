@@ -1,0 +1,13 @@
+{{- /*
+  Overrides Congo's 404 page: same text (i18n/en.toml), with the homepage's
+  heading and body styles (layouts/_partials/home/about.html).
+*/ -}}
+{{ define "main" }}
+  <div class="page-column">
+    <article class="home-bio prose dark:prose-invert">
+      <h2>{{ i18n "error.404_title" | emojify }}</h2>
+      <p>{{ i18n "error.404_error" | emojify }}</p>
+      {{ with i18n "error.404_description" }}<p>{{ . | emojify }}</p>{{ end }}
+    </article>
+  </div>
+{{ end }}

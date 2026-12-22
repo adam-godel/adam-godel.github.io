@@ -7,6 +7,13 @@ hideTitle: true
 ## Past Projects
 
 {{< box
+    title="CS535 Final Project: QIP = PSPACE"
+    meta="December 2026"
+    links="Writeup | /files/QIP_Writeup.pdf" >}}
+As part of my complexity theory class, I created a short writeup and gave a class presentation on the paper "QIP = PSPACE" by Jain et al., which proves that interactive proofs with a quantum verifier and prover are no more powerful than classical ones. The writeup starts with a classical simplification, expressing a Merlin-Arthur game with classical messages as a linear program. It then moves to the quantum setting, where the messages become quantum states and the linear program becomes a semidefinite program, and gives an overview of how a parallel multiplicative weights algorithm can approximate its optimum in polynomial space.
+{{< /box >}}
+
+{{< box
     title="BU CASP Systems Lab: Quantum Clock Synchronization"
     meta="September 2026"
     links="Presentation | /files/QCS_Presentation.pdf" >}}
