@@ -20,19 +20,19 @@ Autocorrelation and partial autocorrelation functions; stationary and nonstation
 
 ## Fall 2026
 
-{{< box title="PY537: Quantum Platforms" >}}
+{{< box title="PY537: Quantum Platforms" badge="Received an A" badgePosition="bottom" >}}
 Self-contained introduction to physical qubits, control by external fields, pulse sequences, qubit-qubit coupling, qubit-photon coupling, noise and decoherence and mitigation techniques. A survey of experimental quantum device physics: superconducting qubits, neutral atom arrays, solid state and spin qubits, ion traps, entangled photons, single molecule circuitry, etc. Brief survey of available quantum architectures and software stacks.
 {{< /box >}}
 
-{{< box title="CS535: Complexity Theory" >}}
+{{< box title="CS535: Complexity Theory" badge="Received an A" badgePosition="bottom" >}}
 Covers topics of current interest in the theory of computation chosen from computational models, games and hierarchies of problems, abstract complexity theory, informational complexity theory, time-space trade-offs, probabilistic computation, and recent work on particular combinatorial problems.
 {{< /box >}}
 
-{{< box title="MA531: Mathematical Logic" >}}
+{{< box title="MA531: Mathematical Logic" badge="Received an A" badgePosition="bottom" >}}
 The investigation of logical reasoning with mathematical methods. The syntax and semantics of sentential logic and quantificational logic. The unifying Godel Completeness Theorem, and models of theories. A look at the Godel Incompleteness Theorem and its ramifications.
 {{< /box >}}
 
-{{< box title="CC320: Extended Multimedia Encounters with Core Texts" >}}
+{{< box title="CC320: Extended Multimedia Encounters with Core Texts" badge="Received an A" badgePosition="bottom" >}}
 Invites students to re-imagine a favorite Core text in a new, digital format and context. Each section focuses on a particular Core text to consider, reflect and develop a new mediation of that work. The topic this semester is the *Analects* by Confucius.
 {{< /box >}}
 
